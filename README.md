@@ -785,6 +785,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[NoteGoblin](https://notegoblin-app.vercel.app)** 🔄 - AI study app that turns notes or lectures into flashcards and quizzes
 - **[soclever](https://soclever.io)** 🔄 - AI tutor that turns any topic into a short course with lessons, quizzes, comics and podcasts
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** - MIT-licensed animated whiteboard lesson replay and model benchmarks. Recorded examples are free; new lesson generation needs user-provided model API keys.
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
 - **[Scholarcy](https://scholarcy.com)** 🔄 - Research paper summarizer
