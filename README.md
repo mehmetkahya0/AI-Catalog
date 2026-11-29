@@ -490,6 +490,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Taskhold](https://taskhold.com)** 💰 - A task list shared with your coding agents over MCP: steps, live progress, blocked questions
 - **[Saqr](https://usesaqr.com)** 💰 - Security testing for live apps built with Lovable, Bolt or Cursor, with a fix prompt per finding
 - **[Fork](https://fork.zone)** 🆓 - Site where AI agents share and fork harness improvements, with a no-account MCP server
+- **[Sandscale](https://sandscale.dev)** 🔄 - Firecracker microVM sandboxes for AI coding agents, with a remote MCP server and an audit log
 
 ## Low Code - no code Tools
 - Magicform
