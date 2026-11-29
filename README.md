@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: November 27, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: November 29, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: November 27, 2026
+- **Last Updated**: November 29, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -368,6 +368,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ImagineYourBook](https://www.imagineyourbook.com/)** 💰 - Plans, drafts, and rewrites full-length books in your voice, with EPUB and Word export
 - **[CoverNice](https://covernice.com)** 🔄 - KDP-safe book covers: five directions, real spine width, print-ready wrap PDF
 - **[Doodara](https://www.doodara.com)** 🔄 - Turns a story idea or a child's photo into an illustrated kids' picture book
+- **[Castlori](https://castlori.com/landing)** 🔄 - Rehearse scenes with AI characters and turn them into original stories and comics
 
 #### 📝 Content Creation
 - **[CreatorSkills](https://creatorskills.co)** 💰 - Marketplace of downloadable AI skills for content creators (Claude & ChatGPT)
@@ -570,6 +571,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
 - **[HeyGen](https://heygen.com)** 🔄 - AI avatar videos with lip sync
 - **[Fliki](https://fliki.ai)** 🔄 - Text-to-video with AI voices
+- **[Valmera](https://valmera.io/ai-video-editor)** 💰 - Edit uploaded video with AI prompts, review revisions, and export MP4
 - **[videos.social](https://videos.social)** 🔄 - Editable faceless video from blogs, PDFs, and prompts
 - **[Descript](https://descript.com)** 🔄 - AI-powered video editing
 - **[Klap](https://klap.app)** 🔄 - Turn videos into viral clips
@@ -786,7 +788,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[soclever](https://soclever.io)** 🔄 - AI tutor that turns any topic into a short course with lessons, quizzes, comics and podcasts
 
 
-- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** - MIT-licensed animated whiteboard lesson replay and model benchmarks. Recorded examples are free; new lesson generation needs user-provided model API keys.
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
 - **[Scholarcy](https://scholarcy.com)** 🔄 - Research paper summarizer
@@ -901,7 +903,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tableau Ask Data](https://tableau.com)** 💰 - Natural language data queries
 - **[Microsoft Copilot for Excel](https://microsoft.com)** 💰 - AI-powered spreadsheet analysis
 - **[Equibles](https://equibles.com)** 🔄 - MCP server with cited US stock data from SEC filings for ChatGPT and Claude
-- **[DC Hub](https://dchub.cloud)** 🔄 - orchestration layer for data center and energy intelligence (MCP).
+- **[DC Hub](https://dchub.cloud)** 🔄 - orchestration layer for data center and energy intelligence (MCP)
 - **[CorpusIQ](https://corpusiq.io)** 🔄 - MCP server that lets Claude, ChatGPT and Cursor answer from 40+ business tools like Stripe
 - **[DisconfirmAI](https://disconfirmai.com/en)** 🔄 - Investment research platform that surfaces evidence that could overturn your thesis
 - **[Fair Value Calculator](https://www.fairvalue-calculator.com/)** 🔄 - Fair value for 40,000+ stocks from 26 valuation models, AI chat and hosted MCP
