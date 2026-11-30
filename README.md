@@ -882,12 +882,12 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 > Tools to detect AI-generated content
 
 #### 🔍 Content Detection
+- **[AssetFeed AI Detector](https://assetfeed.com/ai-content-detector)** 🔄 - Free estimate of how much English text (50+ words) reads as AI-written; API and MCP
 - **[GPTZero](https://gptzero.me)** 🔄 - AI content detection for educators
 - **[Originality.ai](https://originality.ai)** 💰 - AI content and plagiarism detector
 - **[Copyleaks](https://copyleaks.com)** 🔄 - AI content detection platform
 - **[Writer AI Detector](https://writer.com/ai-content-detector/)** 🆓 - Free AI content detector
 - **[Coda One](https://www.codaone.ai/)** 🔄 - Free unlimited AI detector, no signup; free daily uses on the writing tools
-- **[AssetFeed AI Detector](https://assetfeed.com/ai-content-detector)** 🔄 - Free estimate of how much English text (50+ words) reads as AI-written; API and MCP
 
 #### 📊 Advanced Analysis
 - **[Turnitin](https://turnitin.com)** 💰 - Academic integrity solutions
