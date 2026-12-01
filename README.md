@@ -303,6 +303,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Upword](https://www.upword.ai/)** 🔄 - Research and reading companion
 - **[Quino](https://quino.ai)** 🔄 - Academic paper summarizer
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
+- **[PdfWord](https://pdfwordtools.pages.dev)**  🆓 - Free AI PDF tools: summarize, convert and edit PDFs in your browser
 
 #### 🌐 Web & General Content
 - **[Recall](https://www.getrecall.ai/)** 🔄 - Summarize anything, forget nothing
