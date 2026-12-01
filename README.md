@@ -592,6 +592,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BeatMV](https://beatmv.ai)** 🔄 - AI music video generator that turns any song into a beat-synced music video
 - **[iArt](https://www.iart.ai)** 🔄 - Creates motion graphics from prompts and refines them through chat
 - **[SubtitleGenerator](https://subtitlegenerator.app)** 🔄 - Subtitle one video up to 10 minutes free, no signup. Your video stays on your device
+- **[HyperFrames Studio](https://hyperframes.studio)** 🔄 - AI video editor by HeyGen: add footage, say the edit, and its agent cuts and captions it
 
 #### 🆕 Emerging Platforms
 - **[Haiper AI](https://haiper.ai)** 🆕🔄 - Fast video generation
