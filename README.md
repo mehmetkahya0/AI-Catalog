@@ -191,6 +191,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ThumbnailSnap](https://thumbnailsnap.com/youtube-thumbnail-maker)** 🆕🔄 - AI YouTube, Shorts and TikTok thumbnails with an editable text layer
 - **[ArchitecturesAI](https://architecturesai.com)** 🔄 - AI architecture renders from prompts, sketches, floor plans or photos; 1 free render
 - **[The Tattoo Generator](https://thetattoogenerator.com)** 🔄 - Tattoo design references in about a minute. First preview free, no subscription.
+- **[Pet Tarot Cards](https://pettarotcards.com/)** 🔄 - Paints a 78-card tarot deck from your pet's photo. First card free, then $39 once.
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
