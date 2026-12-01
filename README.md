@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: November 29, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 1, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: November 29, 2026
+- **Last Updated**: December 1, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -304,7 +304,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Upword](https://www.upword.ai/)** 🔄 - Research and reading companion
 - **[Quino](https://quino.ai)** 🔄 - Academic paper summarizer
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
-- **[PdfWord](https://pdfwordtools.pages.dev)**  🆓 - Free AI PDF tools: summarize, convert and edit PDFs in your browser
+- **[PdfWord](https://pdfwordtools.pages.dev)** 🆓 - Browser PDF toolkit with AI summarize and extract (Gemini); most tools run client-side
 
 #### 🌐 Web & General Content
 - **[Recall](https://www.getrecall.ai/)** 🔄 - Summarize anything, forget nothing
@@ -594,8 +594,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BeatMV](https://beatmv.ai)** 🔄 - AI music video generator that turns any song into a beat-synced music video
 - **[iArt](https://www.iart.ai)** 🔄 - Creates motion graphics from prompts and refines them through chat
 - **[SubtitleGenerator](https://subtitlegenerator.app)** 🔄 - Subtitle one video up to 10 minutes free, no signup. Your video stays on your device
-- **[CutVoke](https://github.com/frankShan001/CutVoke)** 🆕🆓 - Open-source local-first video editor; Claude Code, Codex or any MCP client edits the same timeline
-- **[HyperFrames Studio](https://hyperframes.studio)** 🔄 - AI video editor by HeyGen: add footage, say the edit, and its agent cuts and captions it
+- **[CutVoke](https://github.com/frankShan001/CutVoke)** 🆕🆓 - Open-source local-first video editor; Claude Code or any MCP client edits the timeline
+- **[HyperFrames Studio](https://hyperframes.studio)** 🔄 - AI video editor by HeyGen: say the edit and its agent cuts and captions your footage
+- **[APIXO AI](https://apixo.ai)** 💰 - Generate videos from text or images in a web playground or through an API
 
 #### 🆕 Emerging Platforms
 - **[Haiper AI](https://haiper.ai)** 🆕🔄 - Fast video generation
@@ -732,6 +733,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[MusicGen](https://huggingface.co/facebook/musicgen)** 🆓 - Meta's open-source model
 - **[Riffusion](https://riffusion.com)** 🆓 - AI music generation from text
 - **[AIVA](https://aiva.ai)** 🔄 - AI music composition
+- **[Make Me Rap](https://makemerap.com)** 🔄 - Turns portraits and lyrics into lip-synced AI rap videos in the browser
 
 #### 🎧 Focus & Ambient
 - **[Brain.fm](https://brain.fm)** 🔄 - Focus-enhancing music
