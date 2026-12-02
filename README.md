@@ -401,6 +401,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 📝 Content & Ad Copy
 - **[Adcreative.ai](https://adcreative.ai)** 🔄 - AI-generated ad creatives and copy
+- **[Starpop](https://starpop.ai)** 💰 - AI ad agent that generates UGC, static and video ads for e-commerce
 - **[Rytr](https://rytr.me)** 🔄 - AI writing assistant for various content types
 - **[Cohesive](https://cohesive.so)** 🔄 - AI editor for content creation
 - **[Yaara](https://yaara.ai)** 🔄 - Long-form content writing
