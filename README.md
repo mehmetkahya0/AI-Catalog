@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 1, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 3, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 1, 2026
+- **Last Updated**: December 3, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -657,7 +657,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Poe](https://poe.com)** 🔄 - Multiple AI models in one platform
 - **[Adoree](https://adoree.ai)** 🔄 - AI relationship assistant that helps couples say what they mean and find next steps
 - **[Quock](https://apps.apple.com/app/quock/id6785608333)** 🆓 - Open-source iPhone app to chat with Ollama Cloud models using your ollama.com account
-- **[Okroh](https://okroh.com)** 🆓 🆕 - Private AI chat for Mac and Windows; chats and memory stay encrypted on your computer
+- **[Okroh](https://okroh.com)** 🆕🆓 - Private AI chat for Mac and Windows; chats and memory stay encrypted on your computer
 
 #### 🌐 Browser Integration
 - **[Brave Search](https://search.brave.com)** 🆓 - Privacy-focused search with AI
@@ -957,7 +957,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Pulse](https://pulsecorp.co)** 💰 - AI-moderated market research platform that runs customer interviews at scale
 - **[QuestionPunk](https://www.questionpunk.com)** 🔄 - Surveys and AI-moderated voice and chat interviews that ask follow-up questions
 - **[Qonvert Marketing AI](https://qonvert.ai/services/google-ads)** 💰 - Review Google Ads campaign data and approve proposed changes. Connect via MCP.
-- **[Revenue Scout](https://revenuescout.ai/)** 🔄 - Finds public buying conversations and drafts replies for manual review and posting.
+- **[Revenue Scout](https://revenuescout.ai/)** 🔄 - Finds public buying conversations and drafts replies for manual review and posting
 - **[BulkPublish](https://www.bulkpublish.com)** 🔄 - Social media scheduler for 15 platforms with AI captions and an MCP server
 - **[Wavegrain](https://wavegrain.com)** 🆕 - TikTok slideshows and Instagram carousels for a brand, made, scheduled and posted
 - **[Tweenery](https://tweenery.com)** 🔄 - AI agent that turns an idea or a post you like into an Instagram carousel or TikTok slideshow
