@@ -483,6 +483,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Anansi Haven](https://anansi-haven.anansidata.workers.dev/)** 🔄 - Remote MCP server giving AI agents persistent memory, rooms, messages and tool search
 - **[Atlas Cloud](https://www.atlascloud.ai)** 💰 - AI API gateway: one key for LLM, image, video and audio models
 - **[looot](https://looot.ai)** 💰 - Pay-per-call business data API and MCP server for AI agents
+- **[Groundsocial](https://groundsocial.dev)** 💰 - Pay-per-call social and web data API and MCP server for AI agents (77 platforms)
 - **[OneTag AI](https://onetagai.com)** 🔄 - Add AI to any static site with one script tag, no backend
 - **[HiAPI](https://hiapi.ai)** 💰 - Pay-as-you-go API for image, video, audio and text models; OpenAI-compatible
 - **[Wiro AI](https://wiro.ai)** 💰 - One API for 1,000+ image, video, audio and LLM models, plus workflows, agents and MCP
