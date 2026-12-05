@@ -305,6 +305,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Quino](https://quino.ai)** 🔄 - Academic paper summarizer
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
 - **[PdfWord](https://pdfwordtools.pages.dev)** 🆓 - Browser PDF toolkit with AI summarize and extract (Gemini); most tools run client-side
+- **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel with tables and math equations
 
 #### 🌐 Web & General Content
 - **[Recall](https://www.getrecall.ai/)** 🔄 - Summarize anything, forget nothing
