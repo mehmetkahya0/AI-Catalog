@@ -658,6 +658,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Adoree](https://adoree.ai)** 🔄 - AI relationship assistant that helps couples say what they mean and find next steps
 - **[Quock](https://apps.apple.com/app/quock/id6785608333)** 🆓 - Open-source iPhone app to chat with Ollama Cloud models using your ollama.com account
 - **[Okroh](https://okroh.com)** 🆕🆓 - Private AI chat for Mac and Windows; chats and memory stay encrypted on your computer
+- **[GPTBot.uz](https://gptbot.uz/en/)** 💰 - Uzbek and Russian AI chat in the browser; 3 free trial answers, then a paid package
 
 #### 🌐 Browser Integration
 - **[Brave Search](https://search.brave.com)** 🆓 - Privacy-focused search with AI
