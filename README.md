@@ -498,6 +498,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Fork](https://fork.zone)** 🆓 - Site where AI agents share and fork harness improvements, with a no-account MCP server
 - **[Sandscale](https://sandscale.dev)** 🔄 - Firecracker microVM sandboxes for AI coding agents, with a remote MCP server and an audit log
 - **[LogBrew](https://logbrew.co)** 🔄 - Error tracking, logs and traces that your coding agent reads over MCP, with a generous free tier
+- **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)** 🆓 - Zero-dependency MIT security & reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension for MCP configs and AI agent rules
 
 ## Low Code - no code Tools
 - Magicform
