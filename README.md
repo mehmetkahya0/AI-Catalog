@@ -456,6 +456,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AutoRegex](https://autoregex.xyz)** 🆓 - AI-powered regex generator
 
 ## Developer Tools
+- **[Kunavo](https://kunavo.com)** 💰 - Prepaid AI model API gateway with per-key usage costs and CSV exports.
 - ChatGPT
 - Github Copilot
 - Embedditor
