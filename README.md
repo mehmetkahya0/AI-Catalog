@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 3, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 6, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 3, 2026
+- **Last Updated**: December 6, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -229,7 +229,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Perplexity Pro](https://pro.perplexity.ai)** 🔄 - AI-powered research and search assistant
 - **[Microsoft Copilot](https://copilot.microsoft.com)** 🔄 - Microsoft's AI assistant across products
 - **[Whizi](https://whizi.io)** 💰 - Chat with GPT, Claude, Gemini, Grok, DeepSeek and 280+ models in one app
-- **[unbottled.ai](https://unbottled.ai)** 🔄 - Chat with 120+ mainstream, open and uncensored models. You pick the filter level.
+- **[unbottled.ai](https://unbottled.ai)** 🔄 - Chat with 120+ mainstream and open models, with a filter level you choose
 
 #### 🛠️ Self-Hosted Options
 - **[AI Runner](https://github.com/Capsize-Games/airunner)** 🆓 - Local AI model runner with GUI
@@ -306,7 +306,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Quino](https://quino.ai)** 🔄 - Academic paper summarizer
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
 - **[PdfWord](https://pdfwordtools.pages.dev)** 🆓 - Browser PDF toolkit with AI summarize and extract (Gemini); most tools run client-side
-- **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel with tables and math equations
+- **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel, with tables and math
 
 #### 🌐 Web & General Content
 - **[Recall](https://www.getrecall.ai/)** 🔄 - Summarize anything, forget nothing
@@ -458,7 +458,6 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AutoRegex](https://autoregex.xyz)** 🆓 - AI-powered regex generator
 
 ## Developer Tools
-- **[Kunavo](https://kunavo.com)** 💰 - Prepaid AI model API gateway with per-key usage costs and CSV exports.
 - ChatGPT
 - Github Copilot
 - Embedditor
@@ -478,6 +477,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Datacircle](https://datacircle.dev)** 🆓 - API and MCP server that let AI agents find the best GTM APIs ([API](https://api.datacircle.dev/v1))
 - **[UI Verify](https://uiverify.ai)** 🔄 - Visual regression testing with an AI judge that triages UI diffs
 - **[BetterToken](https://bettertoken.ai)** 💰 - LLM API gateway: one key for Claude, GPT, DeepSeek, Qwen, Kimi and GLM
+- **[Kunavo](https://kunavo.com)** 💰 - Prepaid AI model API gateway with per-key usage costs and CSV exports
 - **[Scalekit](https://scalekit.com)** 🔄 - AI agent integration platform: 600+ connectors, 35,000+ tools, per-user OAuth
 - **[Model Salt](https://modelsalt.com)** 🆓 - MCP server that gives a model outside random choices so one prompt gives varied answers
 - **[Keenable](https://keenable.ai)** 🔄 - Web search and page-fetch API and MCP server for AI agents, with a keyless free tier
@@ -486,7 +486,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Anansi Haven](https://anansi-haven.anansidata.workers.dev/)** 🔄 - Remote MCP server giving AI agents persistent memory, rooms, messages and tool search
 - **[Atlas Cloud](https://www.atlascloud.ai)** 💰 - AI API gateway: one key for LLM, image, video and audio models
 - **[looot](https://looot.ai)** 💰 - Pay-per-call business data API and MCP server for AI agents
-- **[Groundsocial](https://groundsocial.dev)** 💰 - Pay-per-call social and web data API and MCP server for AI agents (77 platforms)
+- **[Groundsocial](https://groundsocial.dev)** 💰 - Pay-per-call social and web data API and MCP server for AI agents, 77 platforms
 - **[OneTag AI](https://onetagai.com)** 🔄 - Add AI to any static site with one script tag, no backend
 - **[HiAPI](https://hiapi.ai)** 💰 - Pay-as-you-go API for image, video, audio and text models; OpenAI-compatible
 - **[Wiro AI](https://wiro.ai)** 💰 - One API for 1,000+ image, video, audio and LLM models, plus workflows, agents and MCP
@@ -502,8 +502,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Fork](https://fork.zone)** 🆓 - Site where AI agents share and fork harness improvements, with a no-account MCP server
 - **[Sandscale](https://sandscale.dev)** 🔄 - Firecracker microVM sandboxes for AI coding agents, with a remote MCP server and an audit log
 - **[LogBrew](https://logbrew.co)** 🔄 - Error tracking, logs and traces that your coding agent reads over MCP, with a generous free tier
-- **[Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/)** 🔄 - Five pure-HTTP Streamable HTTP MCP servers for AI agents (multi-ATS job boards, B2B domain/DNS/tech enrichment, Shopify store intel, technical SEO & llms.txt audits, iOS/Google Play app intelligence)
-- **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)** 🆓 - Zero-dependency MIT security & reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code/Cursor extension for MCP configs and AI agent rules
+- **[Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/)** 🔄 - Five HTTP MCP servers: job boards, domain enrichment, Shopify intel, SEO audits, app data
+- **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)** 🆓 - Open-source linter for MCP configs and AI agent rules: CLI, GitHub Action and VS Code extension
 
 ## Low Code - no code Tools
 - Magicform
@@ -664,7 +664,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Adoree](https://adoree.ai)** 🔄 - AI relationship assistant that helps couples say what they mean and find next steps
 - **[Quock](https://apps.apple.com/app/quock/id6785608333)** 🆓 - Open-source iPhone app to chat with Ollama Cloud models using your ollama.com account
 - **[Okroh](https://okroh.com)** 🆕🆓 - Private AI chat for Mac and Windows; chats and memory stay encrypted on your computer
-- **[Unrestrictable](https://unrestrictable.ai)** 🔄 - Uncensored AI chat across 300+ models, plus images and video; 10 free turns with no sign-up
+- **[Unrestrictable](https://unrestrictable.ai)** 🔄 - AI chat across 300+ models, plus images and video; 10 free turns with no sign-up
 
 #### 🌐 Browser Integration
 - **[Brave Search](https://search.brave.com)** 🆓 - Privacy-focused search with AI
@@ -969,7 +969,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Wavegrain](https://wavegrain.com)** 🆕 - TikTok slideshows and Instagram carousels for a brand, made, scheduled and posted
 - **[Tweenery](https://tweenery.com)** 🔄 - AI agent that turns an idea or a post you like into an Instagram carousel or TikTok slideshow
 - **[MimikFlow](https://mimikflow.com)** 💰 - AI SDR: finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings
-- **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding.
+- **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
