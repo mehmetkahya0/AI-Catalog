@@ -962,6 +962,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BulkPublish](https://www.bulkpublish.com)** 🔄 - Social media scheduler for 15 platforms with AI captions and an MCP server
 - **[Wavegrain](https://wavegrain.com)** 🆕 - TikTok slideshows and Instagram carousels for a brand, made, scheduled and posted
 - **[Tweenery](https://tweenery.com)** 🔄 - AI agent that turns an idea or a post you like into an Instagram carousel or TikTok slideshow
+- **[MimikFlow](https://mimikflow.com)** 💰 - AI SDR: finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
