@@ -499,6 +499,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Fork](https://fork.zone)** 🆓 - Site where AI agents share and fork harness improvements, with a no-account MCP server
 - **[Sandscale](https://sandscale.dev)** 🔄 - Firecracker microVM sandboxes for AI coding agents, with a remote MCP server and an audit log
 - **[LogBrew](https://logbrew.co)** 🔄 - Error tracking, logs and traces that your coding agent reads over MCP, with a generous free tier
+- **[Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/)** 🔄 - Five pure-HTTP Streamable HTTP MCP servers for AI agents (multi-ATS job boards, B2B domain/DNS/tech enrichment, Shopify store intel, technical SEO & llms.txt audits, iOS/Google Play app intelligence)
 
 ## Low Code - no code Tools
 - Magicform
