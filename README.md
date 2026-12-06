@@ -548,6 +548,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BeatMusic](https://beatmusic.ai)** 🔄 - AI music generator that turns a text idea or lyrics into full songs with vocals
 
 #### 🔧 Audio Enhancement
+- **[AI Mashup Maker](https://aimashupmaker.com/)** 🔄 - Mix vocals and backing tracks in the browser, with optional AI stem separation
 - **[Adobe Podcast](https://podcast.adobe.com)** 🆓 - AI audio enhancement
 - **[Krisp](https://krisp.ai)** 🔄 - AI noise cancellation
 - **[Descript](https://descript.com)** 🔄 - AI-powered audio editing
