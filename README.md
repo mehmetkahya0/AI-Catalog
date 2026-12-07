@@ -971,6 +971,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tweenery](https://tweenery.com)** 🔄 - AI agent that turns an idea or a post you like into an Instagram carousel or TikTok slideshow
 - **[MimikFlow](https://mimikflow.com)** 💰 - AI SDR: finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings
 - **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
+- **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you.
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
