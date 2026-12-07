@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 6, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 7, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 6, 2026
+- **Last Updated**: December 7, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -591,7 +591,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ScaleReach](https://www.scalereach.ai)** 💰 - Turns long videos into 9:16 clips with AI captions and face-tracking crop
 - **[Clips Kitty](https://colingpt9.github.io/clips-studio/)** 🆓 - Free open-source desktop app that turns long videos into captioned 9:16 clips on your PC
 - **[Ziztu Clip Maker](https://getziztu.com/clipper)** 🆕🔄 - YouTube, Twitch or Kick links to captioned vertical clips, up to 10 hours
-- **[ClipReap](https://freeaiclipper.com/)** 🆕🔄 - Free browser AI clipper turning YouTube & Twitch videos into 9:16 captioned Shorts with full-frame Title Bar layout (no sign-up daily run)
+- **[ClipReap](https://freeaiclipper.com/)** 🆕🔄 - Free browser AI clipper that turns YouTube and Twitch videos into captioned 9:16 Shorts
 - **[Pic2Video AI](https://pic2videoai.com/)** 🔄 - Turns still photos into short animated videos in the browser
 - **[Hotel Lobby AI](https://hotellobbyai.top/)** 🆕🔄 - Two uploaded photos become a cinematic duet clip on a staged hotel lobby
 - **[UGCFast](https://ugcfast.ai)** 💰 - Persona-matched AI UGC video ads for Meta and TikTok from a product URL
@@ -974,7 +974,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tweenery](https://tweenery.com)** 🔄 - AI agent that turns an idea or a post you like into an Instagram carousel or TikTok slideshow
 - **[MimikFlow](https://mimikflow.com)** 💰 - AI SDR: finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings
 - **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
-- **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you.
+- **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
