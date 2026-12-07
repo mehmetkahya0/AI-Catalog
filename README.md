@@ -647,6 +647,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [LeiaPix](https://convert.leiapix.com/?utm_source=futurepedia&utm_medium=marketplace&utm_campaign=futurepedia)
 - Alpha3D
 - **[objekto.io](https://objekto.io/en)** 🆕🔄 - Words, a photo or a sketch to a multi-part 3D-printable design, then printed and delivered
+- **[Modelfy 3D](https://modelfy.art/)** 🆕🔄 - Converts single images or text into textured 3D meshes with GLB, OBJ, STL, and USDZ exports
 
 ## Search Engines & Chatbot's
 > AI-powered search and conversational interfaces
