@@ -990,6 +990,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Telo](https://telo.ferryman.app/)** 🔄 - AI health coach: summarizes Apple Health data and answers questions on sleep and workouts
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
+- **[Knovum](https://github.com/madebyzan/knovum)** 🆓 - Local-first knowledge base with on-device transcription, OCR and answers cited to the source
 
 #### 📧 Communication
 - **[Superhuman](https://superhuman.com)** 💰 - AI-powered email client
