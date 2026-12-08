@@ -975,6 +975,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[MimikFlow](https://mimikflow.com)** 💰 - AI SDR: finds buying-signal leads, follows up on LinkedIn, email and WhatsApp, books meetings
 - **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
 - **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you
+- **[BuyBacklinks](https://buybacklinks.dev)** 🔄 - Automated submission to 444 free AI and SaaS directories with screenshots, pay per verified
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
