@@ -1051,6 +1051,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Jagoda
 - linnk
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** 🆓 - Calculus solver for derivatives, integrals and limits with AI step explanations
+- **[scorm-packager](https://github.com/minicoursegenerator/scorm-packager)** 🆕🆓 - Open-source agent skill that packages HTML lessons and quizzes as SCORM 1.2/2004 for any LMS
 
 ## Text to Video
 - Synthesia
