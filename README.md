@@ -861,6 +861,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 
 ## Photo Editing
+- **[500Toolbox](https://www.500toolbox.com/)** 🆓 - free online tools including an AI background remover, OCR and a PDF compressor, plus an MCP server with 30 tools for AI agents. No signup; most tools run on-device.
 - [Clipdrop](https://clipdrop.co)
 - **[HumanizePhoto](https://humanizephoto.com/create-realistic-ai-images)** 🔄 - Refine plastic skin and artificial lighting in existing AI-generated photos
 - [insightface.ai](https://insightface.ai)
