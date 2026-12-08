@@ -1051,6 +1051,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Jagoda
 - linnk
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** 🆓 - Calculus solver for derivatives, integrals and limits with AI step explanations
+- **[product-tour](https://github.com/minicoursegenerator/product-tour)** 🆕🆓 - Open-source agent skill that turns screenshots into click-through product tours as SCORM or web
 
 ## Text to Video
 - Synthesia
