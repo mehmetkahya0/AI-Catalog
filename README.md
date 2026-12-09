@@ -1061,6 +1061,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** 🆓 - Calculus solver for derivatives, integrals and limits with AI step explanations
 - **[JLPT Read](https://jlptread.com/)** 🆓 - Japanese graded reading (JLPT N5–N1) with AI-assisted stories, morphological furigana converter, audio narration, kanji stroke animations, and printable PDF worksheets
 - **[scorm-packager](https://github.com/minicoursegenerator/scorm-packager)** 🆕🆓 - Open-source agent skill that packages HTML lessons and quizzes as SCORM 1.2/2004 for any LMS
+- **[product-tour](https://github.com/minicoursegenerator/product-tour)** 🆕🆓 - Open-source agent skill that turns screenshots into click-through product tours as SCORM or web
 
 ## Text to Video
 - Synthesia
