@@ -192,6 +192,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ArchitecturesAI](https://architecturesai.com)** 🔄 - AI architecture renders from prompts, sketches, floor plans or photos; 1 free render
 - **[The Tattoo Generator](https://thetattoogenerator.com)** 🔄 - Tattoo design references in about a minute. First preview free, no subscription.
 - **[Pet Tarot Cards](https://pettarotcards.com/)** 🔄 - Paints a 78-card tarot deck from your pet's photo. First card free, then $39 once.
+- **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie in 20 styles. First headshot free with a watermark, packs from $12.
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
