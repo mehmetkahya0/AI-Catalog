@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 7, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 9, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 7, 2026
+- **Last Updated**: December 9, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -192,8 +192,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ArchitecturesAI](https://architecturesai.com)** 🔄 - AI architecture renders from prompts, sketches, floor plans or photos; 1 free render
 - **[The Tattoo Generator](https://thetattoogenerator.com)** 🔄 - Tattoo design references in about a minute. First preview free, no subscription.
 - **[Pet Tarot Cards](https://pettarotcards.com/)** 🔄 - Paints a 78-card tarot deck from your pet's photo. First card free, then $39 once.
-- **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie. First one free, packs from $12
-- **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations, and tilemaps from static images
+- **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie; first one free
+- **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations and tilemaps from static images
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
@@ -541,7 +541,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Speechify](https://speechify.com)** 🔄 - Text-to-speech with natural voices
 - **[Resemble AI](https://resemble.ai)** 💰 - Custom voice cloning
 - **[Voiceshard](https://voiceshard.com)** 🔄 - Free AI text to speech: create and listen with no signup, sign in free to download
-- **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit & Parakeet TDT v3 (MIT)
+- **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit and Parakeet models
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
@@ -580,7 +580,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Seedance Now](https://seedancenow.com)** 🔄 - Independent multi-model text and image to video studio with 1080p output
 - **[Imagera](https://imagera.ai)** 💰 - Multi-model AI video and image studio with Character IDs for consistent faces and products
 - **[H3 MiniMax](https://h3minimax.com/)** 🔄 - Turn a text prompt or a photo into a short AI video with the MiniMax H3 model
-- **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance 2.5, Kling 4.0 and Wan 3.0 videos, with the price shown first
+- **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance, Kling and Wan videos, with the price shown first
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
@@ -625,7 +625,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 ## 3D
 - Meshy
 - [Luphra](https://www.luphra.com)
-- [Mint Modeler](https://mint.gg/) - AI 3D model generator, remote MCP server, REST API, and 8,573+ free CC0 3D models
+- **[Mint Modeler](https://mint.gg/)** 🔄 - AI 3D model generator with a remote MCP server, REST API and free CC0 models
 - StudioGPT
 - Pixela AI
 - Get 3D (nvidia)
@@ -652,7 +652,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [LeiaPix](https://convert.leiapix.com/?utm_source=futurepedia&utm_medium=marketplace&utm_campaign=futurepedia)
 - Alpha3D
 - **[objekto.io](https://objekto.io/en)** 🆕🔄 - Words, a photo or a sketch to a multi-part 3D-printable design, then printed and delivered
-- **[Modelfy 3D](https://modelfy.art/)** 🆕🔄 - Converts single images or text into textured 3D meshes with GLB, OBJ, STL, and USDZ exports
+- **[Modelfy 3D](https://modelfy.art/)** 🆕🔄 - Turns images or text into textured 3D meshes with GLB, OBJ, STL and USDZ exports
 
 ## Search Engines & Chatbot's
 > AI-powered search and conversational interfaces
@@ -878,9 +878,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[RoomLab.app](https://roomlab.app)** 🔄 - Virtual staging, decluttering and restyling for room and property photos
 - **[October](https://www.october-ai.com)** 🔄 - iPhone app: a guided walk through a home becomes listing photos and a walkthrough video
 - **[Pinin](https://pinin.ai)** 🔄 - Restores damaged, faded and blurry old photos and colorizes black-and-white shots
-- **[AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)** 🔄 - Browser AI portrait lighting studio with 6 cinema looks, comparison slider, and .CUBE LUTs
+- **[AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)** 🔄 - Browser AI portrait lighting studio with 6 cinema looks, a comparison slider and .CUBE LUTs
+- **[BeardStyles](https://beardstyles.org)** 🔄 - Preview beard styles on your portrait before growing or trimming
 
-  
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
 - [WebChatGPT](https://chrome.google.com/webstore/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn/related)
@@ -1060,7 +1060,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Jagoda
 - linnk
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** 🆓 - Calculus solver for derivatives, integrals and limits with AI step explanations
-- **[JLPT Read](https://jlptread.com/)** 🆓 - Japanese graded reading (JLPT N5–N1) with AI-assisted stories, morphological furigana converter, audio narration, kanji stroke animations, and printable PDF worksheets
+- **[JLPT Read](https://jlptread.com/)** 🆓 - Graded Japanese reading (JLPT N5–N1) with AI-assisted stories, furigana, audio and worksheets
 - **[scorm-packager](https://github.com/minicoursegenerator/scorm-packager)** 🆕🆓 - Open-source agent skill that packages HTML lessons and quizzes as SCORM 1.2/2004 for any LMS
 - **[product-tour](https://github.com/minicoursegenerator/product-tour)** 🆕🆓 - Open-source agent skill that turns screenshots into click-through product tours as SCORM or web
 
