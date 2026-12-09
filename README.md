@@ -539,6 +539,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Speechify](https://speechify.com)** 🔄 - Text-to-speech with natural voices
 - **[Resemble AI](https://resemble.ai)** 💰 - Custom voice cloning
 - **[Voiceshard](https://voiceshard.com)** 🔄 - Free AI text to speech: create and listen with no signup, sign in free to download
+- **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit & Parakeet TDT v3 (MIT)
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
