@@ -623,6 +623,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 ## 3D
 - Meshy
 - [Luphra](https://www.luphra.com)
+- [Mint Modeler](https://mint.gg/) - AI 3D model generator, remote MCP server, REST API, and 8,573+ free CC0 3D models
 - StudioGPT
 - Pixela AI
 - Get 3D (nvidia)
