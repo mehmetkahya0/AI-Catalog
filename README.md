@@ -1055,6 +1055,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Jagoda
 - linnk
 - **[Derivative Calculator AI](https://derivativecalculatorai.com/)** 🆓 - Calculus solver for derivatives, integrals and limits with AI step explanations
+- **[JLPT Read](https://jlptread.com/)** 🆓 - Japanese graded reading (JLPT N5–N1) with AI-assisted stories, morphological furigana converter, audio narration, kanji stroke animations, and printable PDF worksheets
 
 ## Text to Video
 - Synthesia
