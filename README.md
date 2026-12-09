@@ -1006,6 +1006,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Microsoft Power Automate](https://powerautomate.microsoft.com)** 🔄 - Business process automation
 - **[n8n](https://n8n.io)** 🆓 - Open source workflow automation
 - **[Aident Loadout](https://aident.ai)** 🔄 - Remote MCP server connecting Claude Code, Codex and Cursor to your apps
+- **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** 💰 - Official remote MCP server to manage Eventtia events, attendees, registrations and check-ins
 
 ## AI's for SQL
 - Airops
