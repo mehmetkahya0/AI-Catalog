@@ -507,6 +507,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Apify MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/)** 🔄 - Five HTTP MCP servers: job boards, domain enrichment, Shopify intel, SEO audits, app data
 - **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)** 🆓 - Open-source linter for MCP configs and AI agent rules: CLI, GitHub Action and VS Code extension
 - **[AlphaOSINT MCP Servers](https://github.com/johnisanerd/alphaosint-mcp-servers)** 🔄 - Hosted MCP servers for AI agents: Google Jobs, Flights, Scholar, AI Overview, YouTube transcripts
+- **[Hemmingway Cloud](https://cloud.hemmingway.io)** 🔄 - OpenAI-compatible LLM API (Qwen4-35B 1M at 1,500 tok/s, Hemmingway-1.5) and hosted MCP server
 
 ## Low Code - no code Tools
 - Magicform
