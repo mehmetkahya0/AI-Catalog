@@ -314,6 +314,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Brave Search Summarizer](https://www.brave.com)** 🆓 - Built into Brave browser
 - **[Shortify](https://shortify.pro)** 🔄 - Mobile-focused summarizer
 - **[ChatGPT for Google](https://chrome.google.com/webstore/detail/chatgpt-for-google/jgjaeacdkonaoafenlfkkkmbaopkbilf/related)** 🆓 - Search enhancement
+- **[Claudbar](https://claudbar.com)** 🔄 - AI sidebar for Chrome and Firefox to summarize, translate and chat about any page
 
 #### 🏢 Business & Meetings
 - **[Loopin AI](https://www.loopinhq.com/)** 🔄 - Meeting summarizer and workspace
