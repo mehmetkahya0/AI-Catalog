@@ -193,6 +193,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[The Tattoo Generator](https://thetattoogenerator.com)** 🔄 - Tattoo design references in about a minute. First preview free, no subscription.
 - **[Pet Tarot Cards](https://pettarotcards.com/)** 🔄 - Paints a 78-card tarot deck from your pet's photo. First card free, then $39 once.
 - **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie. First one free, packs from $12
+- **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations, and tilemaps from static images
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
