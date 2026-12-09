@@ -872,6 +872,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[RoomLab.app](https://roomlab.app)** 🔄 - Virtual staging, decluttering and restyling for room and property photos
 - **[October](https://www.october-ai.com)** 🔄 - iPhone app: a guided walk through a home becomes listing photos and a walkthrough video
 - **[Pinin](https://pinin.ai)** 🔄 - Restores damaged, faded and blurry old photos and colorizes black-and-white shots
+- **[AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)** 🔄 - Browser AI portrait lighting studio with 6 cinema looks, comparison slider, and .CUBE LUTs
 
   
 ## Chrome AI Extensions
