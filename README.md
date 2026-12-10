@@ -170,6 +170,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Visual Maker AI](https://visualmakerai.com)** 🆕🔄 - Workspace for AI images, image-to-video and script-to-scene films
 - **[MakeImg](https://makeimg.ai)** 🔄 - AI photo generator: text prompt or reference photo to image with 11 models and free daily credits
 - **[TattooTryOn](https://tattootryon.app/)** 🔄 - Upload a photo of the spot, place a design and see it as a healed tattoo
+- **[free AI image generator no sign up](https://veida.ai/image/free-ai-image-generator-no-sign-up)** - AI image and video studio with a per-edit page for each job — hairstyle, outfit, expression, background — and a free tier that runs without an account
 
 #### 🆕 Specialized Tools
 - **[ArtImageHub](https://artimagehub.com/old-photo-restoration)** 🔄 - AI old photo restoration that fixes scratches, fading and water damage
