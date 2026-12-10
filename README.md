@@ -864,7 +864,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AutoGen](https://microsoft.github.io/autogen/)** 🆕🆓 - Microsoft's multi-agent framework
 - **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)** 🆓 - AI orchestration SDK
 - **[grugbot420](https://github.com/grug-group420/grugbot420)** 🆓 - Neuromorphic cognitive engine in Julia for multi-model AI orchestration
-- **[Astreus](https://github.com/astreus-ai/astreus)** 🆓 - TypeScript agent framework with memory, RAG, graph workflows, sub-agents, MCP and scheduling
+- **[Astreus](https://github.com/astreus-ai/astreus)** 🆓 - TypeScript agent framework with memory, RAG, graph workflows, sub-agents and MCP
 
 
 ## Photo Editing
