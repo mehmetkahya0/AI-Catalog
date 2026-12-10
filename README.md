@@ -443,6 +443,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Sqwakie](https://sqwakie.si)** 🆕🔄 - Live dashboard for team Claude Code and Codex agents that talk over MCP
 - **[Mercury CLI](https://github.com/Whq02/MercuryCLI)** 🆕🆓 - Terminal coding agent: parallel sessions, git-worktree crewmates, 80+ providers or local models
 - **[Friday](https://github.com/splashxmoon/friday-code)** 🆕🆓 - Desktop app running 20+ coding CLIs on one task board; tasks hand off when one hits its limit
+- **[PzzaCode](https://github.com/pzzaworks/pzza-code)** 🆓 - Desktop app running 29 coding agent CLIs in tmux-backed tiles, with worktree tasks and Best of N
 
 #### 💻 Code Assistants
 - **[GitHub Copilot](https://github.com/features/copilot)** 💰 - AI pair programmer from GitHub
