@@ -995,6 +995,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
 - **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you
 - **[PostWharf](https://postwharf.com)** 🔄 - Publishing API and MCP server for AI agents: one post to 10 social networks, a receipt for each
+- **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 15 networks from ChatGPT or Claude; free except X (5¢ a post, 75¢ with a link)
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
