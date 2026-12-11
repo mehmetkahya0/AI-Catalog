@@ -867,6 +867,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 
 ## Photo Editing
+- **[500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)** 🆓 - AI background remover, on-device after 84 MB download; reduced copy may go to AI server. No signup.
 - [Clipdrop](https://clipdrop.co)
 - **[HumanizePhoto](https://humanizephoto.com/create-realistic-ai-images)** 🔄 - Refine plastic skin and artificial lighting in existing AI-generated photos
 - [insightface.ai](https://insightface.ai)
