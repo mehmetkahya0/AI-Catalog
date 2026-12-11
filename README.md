@@ -734,6 +734,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Hidden Door
 - AI puzzles
 - **[Couscous: Secret Word](https://couscous.ai)** 🆕🔄 - Yes-or-no word-guessing game; a language model judges every question
+- **[Wombow](https://wombow.com)** 🆕🔄 - Calm AI gaming companion for Windows and iPhone with real-time voice reactions, optional floating mascot overlay, custom personality, BYOK voice, free weekly cloud hours, and an optional local GPU mode on Windows
  
 ## Experiments
 - Auto GPT
