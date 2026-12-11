@@ -159,6 +159,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 #### 🔄 Freemium Options
 - **[Fast Image AI](https://fastimage.ai)** 🆓 - Turn photos into Ghibli, Pixar, sketch and other art styles
+- **[FreeAIGenerator](https://freeaigenerator.ai/ai-image-generator/)** 🔄 - Browser-based AI image generator: one image every 30 days, signup not required
 - **[Pixonara](https://pixonara.com)** 🔄 - Browser workspace for AI images and short videos from prompts or references
 - **[Eimu](https://eimu.art)** 🔄 - Online GPT Image 2 & Nano Banana Pro image generator, no API key or relay setup required
 - **[Ideogram 3.0](https://ideogram.ai)** 🆕🔄 - Best text rendering in images (March 2025)
