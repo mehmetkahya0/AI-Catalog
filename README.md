@@ -823,6 +823,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 - **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
+- **[AIDAN](https://aidan.agentcat.app/?lang=en)** 🔄 - Practice AI skills across 15 tracks with free course books, daily questions, and mock tests
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
 - **[Scholarcy](https://scholarcy.com)** 🔄 - Research paper summarizer
