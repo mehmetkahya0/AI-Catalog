@@ -337,6 +337,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PromptDrive.ai](https://promptdrive.ai)** 🔄 - Prompt management and optimization
 - **[PromptInterface.ai](https://promptinterface.ai)** 🔄 - Interactive prompt builder
 - **[Prompt Generator](https://trypromptgenerator.com)** 🔄 - Writes prompts for ChatGPT, Claude, Midjourney, Veo and more; free daily allowance, no sign-up
+- **[SkillHubs](https://skillhubs.cc)** 🔄 - Curated AI agent skills (structured Markdown) for Claude Code, Cursor and ChatGPT
 
 #### 🎨 Image Generation Prompts
 - **[AI Image Lab](https://aiimagelab.art)** 🆓 - Free AI image generator with curated prompt library across 8 categories. 4K output
