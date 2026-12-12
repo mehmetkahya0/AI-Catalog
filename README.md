@@ -618,6 +618,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[CutVoke](https://github.com/frankShan001/CutVoke)** 🆕🆓 - Open-source local-first video editor; Claude Code or any MCP client edits the timeline
 - **[HyperFrames Studio](https://hyperframes.studio)** 🔄 - AI video editor by HeyGen: say the edit and its agent cuts and captions your footage
 - **[APIXO AI](https://apixo.ai)** 💰 - Generate videos from text or images in a web playground or through an API
+- **[AISwapLab](https://aiswaplab.com)** 🆕🔄 - 4s-5min multi-person AI video & photo character swap (up to 8 people), 67 image skills, REST API
+
 
 #### 🆕 Emerging Platforms
 - **[Haiper AI](https://haiper.ai)** 🆕🔄 - Fast video generation
