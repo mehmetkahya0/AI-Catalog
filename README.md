@@ -968,6 +968,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[IdeaHunter](https://ideahunter.today)** 🔄 - AI research for demand-backed startup ideas
 - **[Tome](https://tome.app)** 🔄 - AI-powered storytelling
 - **[Beautiful.ai](https://beautiful.ai)** 🔄 - Smart presentation software
+- **[Inplain](https://inplain.app)** 🔄 - Turns AI output into editable decks, reports and dashboards shared as live links
 
 #### 💼 Operations & Management
 - **[Notion AI](https://notion.so/ai)** 💰 - AI-powered workspace
