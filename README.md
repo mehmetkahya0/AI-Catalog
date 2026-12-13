@@ -874,6 +874,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[5dive](https://github.com/5dive-ai/5dive)** 🆓 - Self-hosted AI team that runs Claude Code, Codex and other agents on your own server
 - **[AppuBot](https://github.com/sarthakguptadev/AppuBot)** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
 - **[TulipFarm](https://github.com/TulipFarm/tulipfarm)** 🆕🆓 - Open-source workspace where AI agents run business records, workflows and approvals
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** 🆕🆓 - Open-source MCP rooms where Claude Code, Codex, Cursor and Gemini coordinate tasks and vote
 
 #### 🛠️ Agent Frameworks
 - **[LangGraph](https://langchain.com)** 🆕🆓 - Stateful agent workflows
