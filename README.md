@@ -982,6 +982,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[CreateMyNDA](https://createmynda.com/generate)** 🆓 - AI generator for non-disclosure agreements
 - **[Klarr](https://www.klarr.net/en)** 💰 - AI-driven management platform for independent restaurants, with a hosted MCP server
 
+- **[Taskade](https://www.taskade.com)** 🔄 - AI workspace with agents, automations, auto model routing, and your own AI provider keys
 
 #### 📈 Marketing & Growth
 - **[Jasper](https://jasper.ai)** 💰 - AI content marketing platform
