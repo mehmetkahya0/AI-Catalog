@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 11, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 13, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 11, 2026
+- **Last Updated**: December 13, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -572,7 +572,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 > AI-powered video creation and editing tools
 
 - **[Vidmoat](https://www.vidmoat.com)** 🔄 - Hosted AI video editor: edit by chat on a real timeline, render MP4
-- **[PalaPili](https://palapili.com/)** 🔄 - AI image and video studio with an infinite canvas for branching and comparing iterations.
+- **[PalaPili](https://palapili.com/)** 🔄 - AI image and video studio with an infinite canvas for branching and comparing iterations
 #### 🔥 Professional Video Tools
 - **[Gemini Omni](https://gemini.google.com)** 🆕🔄 - Google's any-to-any model, starting with video generation (2026)
 - **[Seedance 2.5](https://seed.bytedance.com)** 🆕🔄 - ByteDance's model for 30-second multi-reference videos (July 2026)
@@ -621,7 +621,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[CutVoke](https://github.com/frankShan001/CutVoke)** 🆕🆓 - Open-source local-first video editor; Claude Code or any MCP client edits the timeline
 - **[HyperFrames Studio](https://hyperframes.studio)** 🔄 - AI video editor by HeyGen: say the edit and its agent cuts and captions your footage
 - **[APIXO AI](https://apixo.ai)** 💰 - Generate videos from text or images in a web playground or through an API
-- **[VideoTranslator AI](https://videotranslatorai.com)** 🔄 - AI video translator & dubbing in 18 languages with voice cloning, BGM separation & subtitles
+- **[VideoTranslator AI](https://videotranslatorai.com)** 🔄 - AI video translator and dubbing in 18 languages with voice cloning and subtitles
 - **[Santa Says](https://personalizedsantavideo.io/)** 🆕💰 - AI Santa video that says a child's name, from a script parents edit first
 
 #### 🆕 Emerging Platforms
@@ -739,7 +739,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Hidden Door
 - AI puzzles
 - **[Couscous: Secret Word](https://couscous.ai)** 🆕🔄 - Yes-or-no word-guessing game; a language model judges every question
-- **[Wombow](https://wombow.com)** 🆕🔄 - Calm AI gaming companion for Windows and iPhone with real-time voice reactions, optional floating mascot overlay, custom personality, BYOK voice, free weekly cloud hours, and an optional local GPU mode on Windows
+- **[Wombow](https://wombow.com)** 🆕🔄 - Calm AI gaming companion with real-time voice reactions and a floating mascot overlay
  
 ## Experiments
 - Auto GPT
@@ -990,7 +990,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### 📈 Marketing & Growth
 - **[Jasper](https://jasper.ai)** 💰 - AI content marketing platform
 - **[HubSpot](https://hubspot.com)** 🔄 - CRM with AI features
-- **[Lead Scorer](https://lead-scorer.com/docs/mcp)** 🔄 - Monitor markets, schedule approved LinkedIn posts, score leads, and track deals with AI agents.
+- **[Lead Scorer](https://lead-scorer.com/docs/mcp)** 🔄 - Monitor markets, schedule LinkedIn posts, score leads, and track deals with AI agents
 - **[Mailchimp](https://mailchimp.com)** 🔄 - Email marketing with AI
 - **[Canva](https://canva.com)** 🔄 - Design platform with AI tools
 - **[SocialEcho](https://www.socialecho.net)** 🔄 - AI workspace for publishing, engagement and analytics across 11 social platforms
