@@ -513,6 +513,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AlphaOSINT MCP Servers](https://github.com/johnisanerd/alphaosint-mcp-servers)** 🔄 - Hosted MCP servers for AI agents: Google Jobs, Flights, Scholar, AI Overview, YouTube transcripts
 - **[Hemmingway Cloud](https://cloud.hemmingway.io)** 🔄 - OpenAI-compatible LLM API with fast Qwen and Hemmingway models, plus a hosted MCP server
 - **[Archcore](https://github.com/archcore-ai/archcore)** 🆓 - Git-native context engineering and spec-driven development for AI coding agents
+- **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
 
 ## Low Code - no code Tools
 - Magicform
