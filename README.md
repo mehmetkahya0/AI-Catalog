@@ -867,6 +867,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[kwant](https://github.com/alexsergivan/kwant)** 🆕🆓 - Self-hosted team of AI bots in one Rust binary with @mention handoffs, routines and approvals
 - **[5dive](https://github.com/5dive-ai/5dive)** 🆓 - Self-hosted AI team that runs Claude Code, Codex and other agents on your own server
 - **[AppuBot](https://github.com/sarthakguptadev/AppuBot)** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
+- **[TulipFarm](https://github.com/TulipFarm/tulipfarm)** 🆕🆓 - Open-source workspace where AI agents run business records, workflows and approvals
 
 #### 🛠️ Agent Frameworks
 - **[LangGraph](https://langchain.com)** 🆕🆓 - Stateful agent workflows
