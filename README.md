@@ -988,6 +988,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### 📈 Marketing & Growth
 - **[Jasper](https://jasper.ai)** 💰 - AI content marketing platform
 - **[HubSpot](https://hubspot.com)** 🔄 - CRM with AI features
+- **[Lead Scorer](https://lead-scorer.com/docs/mcp)** 🔄 - Monitor markets, schedule approved LinkedIn posts, score leads, and track deals with AI agents.
 - **[Mailchimp](https://mailchimp.com)** 🔄 - Email marketing with AI
 - **[Canva](https://canva.com)** 🔄 - Design platform with AI tools
 - **[SocialEcho](https://www.socialecho.net)** 🔄 - AI workspace for publishing, engagement and analytics across 11 social platforms
