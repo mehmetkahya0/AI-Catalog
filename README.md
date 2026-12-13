@@ -570,6 +570,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 > AI-powered video creation and editing tools
 
 - **[Vidmoat](https://www.vidmoat.com)** 🔄 - Hosted AI video editor: edit by chat on a real timeline, render MP4
+- **[PalaPili](https://palapili.com/)** 🔄 - AI image and video studio with an infinite canvas for branching and comparing iterations.
 #### 🔥 Professional Video Tools
 - **[Gemini Omni](https://gemini.google.com)** 🆕🔄 - Google's any-to-any model, starting with video generation (2026)
 - **[Seedance 2.5](https://seed.bytedance.com)** 🆕🔄 - ByteDance's model for 30-second multi-reference videos (July 2026)
