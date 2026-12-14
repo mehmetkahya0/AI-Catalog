@@ -514,6 +514,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Hemmingway Cloud](https://cloud.hemmingway.io)** 🔄 - OpenAI-compatible LLM API with fast Qwen and Hemmingway models, plus a hosted MCP server
 - **[Archcore](https://github.com/archcore-ai/archcore)** 🆓 - Git-native context engineering and spec-driven development for AI coding agents
 - **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
+- **[GenMagic API](https://genmagic.co/pay-as-you-go-ai-api)** 🔄 - Unified OpenAI-compatible pay-as-you-go API and MCP server for 450+ video, image, music, and voice models (Veo 3.1, Seedance 2.5, Wan 3.0, FLUX, Nano Banana, Google Lyria 3) with non-expiring $5+ top-ups
 - **[Marchés du Maroc MCP](https://marchesdumaroc.com/mcp)** 🆓 - MCP server giving AI agents Moroccan public tender, buyer and price data
 
 ## Low Code - no code Tools
@@ -558,6 +559,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AIVA](https://aiva.ai)** 🔄 - AI music composition
 - **[MuseGen](https://musegen.org)** 🆕 - AI music creation platform and audio edit tools
 - **[BeatMusic](https://beatmusic.ai)** 🔄 - AI music generator that turns a text idea or lyrics into full songs with vocals
+- **[GenMagic](https://genmagic.co/pay-as-you-go-ai-music-generator)** 🔄 - Pay-as-you-go AI music, video, and image studio (Google Lyria 3 Pro & Clip per song, Veo 3.1, Seedance 2.5, Wan 3.0, Nano Banana) with no monthly subscription and MP3 download
 
 #### 🔧 Audio Enhancement
 - **[AI Mashup Maker](https://aimashupmaker.com/)** 🔄 - Mix vocals and backing tracks in the browser, with optional AI stem separation
