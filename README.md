@@ -515,6 +515,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Archcore](https://github.com/archcore-ai/archcore)** 🆓 - Git-native context engineering and spec-driven development for AI coding agents
 - **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
 - **[Marchés du Maroc MCP](https://marchesdumaroc.com/mcp)** 🆓 - MCP server giving AI agents Moroccan public tender, buyer and price data
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** 🆓 - Zero-auth clinical & medical MCP server, 5 SKILL.md agent skills, and 41 free health calculators
 
 ## Low Code - no code Tools
 - Magicform
