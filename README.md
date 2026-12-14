@@ -598,6 +598,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Valmera](https://valmera.io/ai-video-editor)** 💰 - Edit uploaded video with AI prompts, review revisions, and export MP4
 - **[videos.social](https://videos.social)** 🔄 - Editable faceless video from blogs, PDFs, and prompts
 - **[Descript](https://descript.com)** 🔄 - AI-powered video editing
+- **[Sekans](https://sekansmedia.com)** 🆕🔄 - Windows editor that cuts silence and filler words from long recordings, each cut undoable
 - **[Klap](https://klap.app)** 🔄 - Turn videos into viral clips
 - **[OpusClip](https://opus.pro)** 🆕🔄 - Auto short clips from long videos
 - **[shortshort](https://www.shortshort.io)** 🆕🔄 - Turns one long video into vertical 9:16 shorts with captions
