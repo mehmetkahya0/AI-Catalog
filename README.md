@@ -515,6 +515,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Archcore](https://github.com/archcore-ai/archcore)** 🆓 - Git-native context engineering and spec-driven development for AI coding agents
 - **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
 - **[Marchés du Maroc MCP](https://marchesdumaroc.com/mcp)** 🆓 - MCP server giving AI agents Moroccan public tender, buyer and price data
+- **[QuorumProof MCP](https://quorumproof.com/docs/)** 🆓 - Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, no auth) for deterministic domain DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculators
 
 ## Low Code - no code Tools
 - Magicform
