@@ -518,6 +518,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[GenMagic API](https://genmagic.co/pay-as-you-go-ai-api)** 🔄 - Unified OpenAI-compatible pay-as-you-go API and MCP server for 450+ video, image, music, and voice models (Veo 3.1, Seedance 2.5, Wan 3.0, FLUX, Nano Banana, Google Lyria 3) with non-expiring $5+ top-ups
 - **[Marchés du Maroc MCP](https://marchesdumaroc.com/mcp)** 🆓 - MCP server giving AI agents Moroccan public tender, buyer and price data
 - **[QuorumProof MCP](https://quorumproof.com/docs/)** 🆓 - Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, no auth) for deterministic domain DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculators
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** 🆓 - Zero-auth clinical & medical MCP server, 5 SKILL.md agent skills, and 41 free health calculators
 
 ## Low Code - no code Tools
 - Magicform
