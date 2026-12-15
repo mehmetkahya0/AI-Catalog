@@ -1016,6 +1016,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PostWharf](https://postwharf.com)** 🔄 - Publishing API and MCP server for AI agents: one post to 10 social networks, a receipt for each
 - **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 15 networks from ChatGPT or Claude; free except X (5¢ a post, 75¢ with a link)
 - **[Hearl](https://hearl.org)** 🔄 - Collects posts about your product from X, Reddit and HN; AI triage, owners and due dates
+- **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Self-serve Reddit marketing platform and OpenAPI 3.1 REST API with free real-time AI brand Reddit diagnostics, subreddit rule pre-checks, scheduled posting, logged-out visibility checks, and 48h-30d retention auto-refunds
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
