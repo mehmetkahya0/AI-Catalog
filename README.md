@@ -627,6 +627,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[HyperFrames Studio](https://hyperframes.studio)** 🔄 - AI video editor by HeyGen: say the edit and its agent cuts and captions your footage
 - **[APIXO AI](https://apixo.ai)** 💰 - Generate videos from text or images in a web playground or through an API
 - **[VideoTranslator AI](https://videotranslatorai.com)** 🔄 - AI video translator and dubbing in 18 languages with voice cloning and subtitles
+- **[VideoTranslator.org](https://videotranslator.org)** 🔄 - Pay-as-you-go AI video subtitle translator, MP4 burner, and voice dubber for up to 2-hour videos
 - **[Santa Says](https://personalizedsantavideo.io/)** 🆕💰 - AI Santa video that says a child's name, from a script parents edit first
 
 #### 🆕 Emerging Platforms
