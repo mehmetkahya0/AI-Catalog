@@ -908,6 +908,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)** 🔄 - Browser AI portrait lighting studio with 6 cinema looks, a comparison slider and .CUBE LUTs
 - **[BeardStyles](https://beardstyles.org)** 🔄 - Preview beard styles on your portrait before growing or trimming
 - **[Photo Tool Shed Background Remover](https://phototoolshed.com/background-remover/)** 🆓 - Removes backgrounds locally with AI, with edge touchups and transparent PNG export
+- **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)** 🆕🔄 - Upload a room photo; AI suggests public-domain paintings, sizes and frames, printed framed to order
 
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
