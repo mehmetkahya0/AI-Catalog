@@ -555,6 +555,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Resemble AI](https://resemble.ai)** 💰 - Custom voice cloning
 - **[Voiceshard](https://voiceshard.com)** 🔄 - Free AI text to speech: create and listen with no signup, sign in free to download
 - **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit and Parakeet models
+- **[Lector](https://lector.page)** 🔄 - Offline Android EPUB and PDF reader with 29 on-device AI voices across 11 languages
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
