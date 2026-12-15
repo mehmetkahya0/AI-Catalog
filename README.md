@@ -517,6 +517,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
 - **[GenMagic API](https://genmagic.co/pay-as-you-go-ai-api)** 🔄 - Unified OpenAI-compatible pay-as-you-go API and MCP server for 450+ video, image, music, and voice models (Veo 3.1, Seedance 2.5, Wan 3.0, FLUX, Nano Banana, Google Lyria 3) with non-expiring $5+ top-ups
 - **[Marchés du Maroc MCP](https://marchesdumaroc.com/mcp)** 🆓 - MCP server giving AI agents Moroccan public tender, buyer and price data
+- **[QuorumProof MCP](https://quorumproof.com/docs/)** 🆓 - Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, no auth) for deterministic domain DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculators
 
 ## Low Code - no code Tools
 - Magicform
