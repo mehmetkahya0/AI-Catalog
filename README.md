@@ -844,6 +844,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[TutorAI](https://tutorai.me)** 🆓 - Learn anything with AI
 - **[Slate](https://slateup.ai)** 🔄 - Interactive AI classroom that generates courses with slides, narration and AI classmates
 - **[StoryRoute](https://storyroute.netlify.app)** 🆓 - Turns any topic or document into a branching, story-driven learning path
+- **[WinkLingo](https://winklingo.com/en/shadowing)** 🔄 - AI English shadowing & quote search across 770K+ YouTube videos, 1.8M+ film clips, and Chrome ext
 
 #### 📝 Academic Tools
 - **[Grammarly](https://grammarly.com)** 🔄 - AI writing enhancement
