@@ -519,6 +519,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Marchés du Maroc MCP](https://marchesdumaroc.com/mcp)** 🆓 - MCP server giving AI agents Moroccan public tender, buyer and price data
 - **[QuorumProof MCP](https://quorumproof.com/docs/)** 🆓 - Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, no auth) for deterministic domain DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculators
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** 🆓 - Zero-auth clinical & medical MCP server, 5 SKILL.md agent skills, and 41 free health calculators
+- **[AutoCat](https://autocatsol.com/)** 🆓 - Read-only MCP server for AI agents: Solana token risk, holders and flags; 176 free tools, no wallet
 
 ## Low Code - no code Tools
 - Magicform
