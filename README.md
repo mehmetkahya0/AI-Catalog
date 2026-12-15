@@ -173,6 +173,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[TattooTryOn](https://tattootryon.app/)** 🔄 - Upload a photo of the spot, place a design and see it as a healed tattoo
 
 #### 🆕 Specialized Tools
+- **[Klarviz](https://klarviz.app)** 🔄 - AI visualization for home renovation: upload a photo of your garden, kitchen or any room, describe your vision, and get a professional before/after rendering in seconds
 - **[ArtImageHub](https://artimagehub.com/old-photo-restoration)** 🔄 - AI old photo restoration that fixes scratches, fading and water damage
 - **[APPLORE](https://applore.app/ai-app-icon-generator)** 🔄 - AI app icon generator for iOS and Android using App Store icons as style references
 - **[Cutout.Free](https://cutout.free/)** 🆓 - Free browser background remover that exports transparent PNG, no account needed
