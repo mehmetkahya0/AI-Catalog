@@ -196,6 +196,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Pet Tarot Cards](https://pettarotcards.com/)** 🔄 - Paints a 78-card tarot deck from your pet's photo. First card free, then $39 once.
 - **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie; first one free
 - **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations and tilemaps from static images
+- **[SelfieForge](https://selfieforge.com)** 🔄 - 3 free daily AI headshots & dating profile photos from one selfie, no subscription
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
