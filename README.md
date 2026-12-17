@@ -551,6 +551,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[FastScribe](https://fastscribe.org/)** 🔄 - Transcribes recordings and public videos into editable text and timestamped subtitles
 - **[TimedSubs](https://timedsubs.com/en)** 🔄 - Aligns a script with a voiceover to create timed subtitles for SRT and VTT export
 #### 🎙️ Voice & Speech
+- **[Free Speech to Text](https://free-speech-to-text.web-free.site/)** 🆓 - Whisper transcription in the browser with word timestamps and TXT/SRT export, no upload
 - **[ElevenLabs](https://elevenlabs.io)** 🔄 - Advanced AI voice synthesis
 - **[Murf](https://murf.ai)** 🔄 - AI voice generator for content
 - **[Speechify](https://speechify.com)** 🔄 - Text-to-speech with natural voices
