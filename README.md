@@ -636,6 +636,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[VideoTranslator.org](https://videotranslator.org)** 🔄 - Pay-as-you-go AI video subtitle translator and voice dubber for videos up to 2 hours
 - **[Santa Says](https://personalizedsantavideo.io/)** 🆕💰 - AI Santa video that says a child's name, from a script parents edit first
 - **[SpokesX](https://www.spokesx.com)** 💰 - AI spokesperson video workspace with reusable AI actors, brand assets, and review workflow
+- **[Magic Hour](https://magichour.ai)** 🔄 - Browser-based AI video, image, and audio studio for image-to-video, lip sync, and video API
 
 #### 🆕 Emerging Platforms
 - **[Haiper AI](https://haiper.ai)** 🆕🔄 - Fast video generation
