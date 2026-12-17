@@ -520,6 +520,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[QuorumProof MCP](https://quorumproof.com/docs/)** 🆓 - Free read-only MCP server for domain DNS/DMARC/SPF audits and AWS RDS Extended Support calculators
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** 🆓 - Zero-auth clinical and medical MCP server with agent skills and free health calculators
 - **[AutoCat](https://autocatsol.com/)** 🆓 - Read-only MCP server for AI agents: Solana token risk, holders and flags; 176 free tools, no wallet
+- **[Agnost AI](https://agnost.ai/)** 🔄 - Evals for AI agents in production: judges every conversation, turns failures into eval datasets
 
 ## Low Code - no code Tools
 - Magicform
