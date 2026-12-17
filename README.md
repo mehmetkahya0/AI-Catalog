@@ -523,6 +523,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** 🆓 - Zero-auth clinical and medical MCP server with agent skills and free health calculators
 - **[AutoCat](https://autocatsol.com/)** 🆓 - Read-only MCP server for AI agents: Solana token risk, holders and flags; 176 free tools, no wallet
 - **[Inola](https://inola.ai)** 🔄 - One API for routine decisions, cited answers and prompt injection checks; free plan, no card
+- **[Agnost AI](https://agnost.ai/)** 🔄 - Evals for AI agents in production: judges every conversation, turns failures into eval datasets
 
 ## Low Code - no code Tools
 - Magicform
