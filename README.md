@@ -637,6 +637,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Santa Says](https://personalizedsantavideo.io/)** 🆕💰 - AI Santa video that says a child's name, from a script parents edit first
 - **[SpokesX](https://www.spokesx.com)** 💰 - AI spokesperson video workspace with reusable AI actors, brand assets, and review workflow
 - **[Magic Hour](https://magichour.ai)** 🔄 - Browser-based AI video, image, and audio studio for image-to-video, lip sync, and video API
+- **[Marly Studio](https://marly.studio)** 🆕🔄 - Free Twitch/Kick/TikTok VOD-to-Shorts clipper with reasons; 60fps, 4h/week free, no signup
 
 #### 🆕 Emerging Platforms
 - **[Haiper AI](https://haiper.ai)** 🆕🔄 - Fast video generation
