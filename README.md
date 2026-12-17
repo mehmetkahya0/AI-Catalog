@@ -448,6 +448,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Friday](https://github.com/splashxmoon/friday-code)** 🆕🆓 - Desktop app running 20+ coding CLIs on one task board; tasks hand off when one hits its limit
 - **[AI-Driven Dev](https://github.com/ai-driven-dev/framework)** 🆓 - Framework that helps engineering teams go from idea to draft pull request with AI
 - **[PzzaCode](https://github.com/pzzaworks/pzza-code)** 🆓 - Desktop app running 29 coding agent CLIs in tmux-backed tiles, with worktree tasks and Best of N
+- **[Mel](https://openmel.dev)** 🆕🔄 - The agentic terminal: AI agents plan, write, test and ship code, with your approval
 
 #### 💻 Code Assistants
 - **[GitHub Copilot](https://github.com/features/copilot)** 💰 - AI pair programmer from GitHub
