@@ -921,6 +921,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BeardStyles](https://beardstyles.org)** 🔄 - Preview beard styles on your portrait before growing or trimming
 - **[Photo Tool Shed Background Remover](https://phototoolshed.com/background-remover/)** 🆓 - Removes backgrounds locally with AI, with edge touchups and transparent PNG export
 - **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)** 🆕🔄 - Upload a room photo; AI suggests public-domain paintings, sizes and frames, printed to order
+- **[SellVivid](https://sellvivid.com)** 🔄 - Create marketplace product photo sets from one image and check image requirements
 
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
