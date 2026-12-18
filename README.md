@@ -493,6 +493,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[MartLLM](https://martllm.com)** 💰 - One OpenAI/Anthropic-compatible API key for text, image, video, music and speech models
 - **[Runheed](https://runheed.com)** 💰 - Error tracking your coding agent reads over MCP: stack traces, breadcrumbs, resolve with the fix
 - **[Anansi Haven](https://anansi-haven.anansidata.workers.dev/)** 🔄 - Remote MCP server giving AI agents persistent memory, rooms, messages and tool search
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** 🆓 - Self-hosted AI API gateway with OpenAI and Anthropic compatibility
 - **[Atlas Cloud](https://www.atlascloud.ai)** 💰 - AI API gateway: one key for LLM, image, video and audio models
 - **[looot](https://looot.ai)** 💰 - Pay-per-call business data API and MCP server for AI agents
 - **[Groundsocial](https://groundsocial.dev)** 💰 - Pay-per-call social and web data API and MCP server for AI agents, 77 platforms
