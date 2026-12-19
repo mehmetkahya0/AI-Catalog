@@ -883,6 +883,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Drevon](https://www.drevon.dev)** 🆓 - Mac app that turns Claude Code or Codex into a go-to-market operator
 - **[Deacon](https://heydeacon.com)** 🆕🔄 - AI support agent for websites that answers from your own docs
 - **[SPIRITT](https://spiritt.ai)** 💰 - AI agent with its own cloud computer that codes, deploys apps and runs sales, ops and admin work
+- **[Offhand MCP](https://offhandapp.com/mcp)** 🆓 - Free remote MCP server that lets Muse, ChatGPT, Gemini and other AI agents work together
 
 #### 🆓 Open Source Agents
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** 🆓 - Local-first desktop AI workforce coordinated by a Commander through one chat
