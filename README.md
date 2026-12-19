@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 17, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 19, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 17, 2026
+- **Last Updated**: December 19, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -197,7 +197,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie; first one free
 - **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations and tilemaps from static images
 - **[SelfieForge](https://selfieforge.com)** 🔄 - 3 free daily AI headshots and dating profile photos from one selfie, no subscription
-- **[Images Upscale](https://www.images-upscale.com/en/image-upscaler)** 🔄 - AI 2x/4x image upscaler preserving 32-bit PNG alpha, batch 50 ZIP, and 2 free daily credits
+- **[Images Upscale](https://www.images-upscale.com/en/image-upscaler)** 🔄 - AI 2x/4x image upscaler with 32-bit PNG alpha support and batch ZIP export
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
@@ -923,7 +923,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BeardStyles](https://beardstyles.org)** 🔄 - Preview beard styles on your portrait before growing or trimming
 - **[Photo Tool Shed Background Remover](https://phototoolshed.com/background-remover/)** 🆓 - Removes backgrounds locally with AI, with edge touchups and transparent PNG export
 - **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)** 🆕🔄 - Upload a room photo; AI suggests public-domain paintings, sizes and frames, printed to order
-- **[SellVivid](https://sellvivid.com)** 🔄 - Create marketplace product photo sets from one image and check image requirements
+- **[SellVivid](https://sellvivid.com)** 🔄 - AI marketplace product photo sets from one image, with image requirement checks
 
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
@@ -1070,6 +1070,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[n8n](https://n8n.io)** 🆓 - Open source workflow automation
 - **[Aident Loadout](https://aident.ai)** 🔄 - Remote MCP server connecting Claude Code, Codex and Cursor to your apps
 - **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** 💰 - Official remote MCP server to manage Eventtia events, attendees, registrations and check-ins
+- **[traxy](https://traxy.ai)** 🔄 - AI GTM engine for B2B outbound with a remote MCP server for AI clients
 
 ## AI's for SQL
 - Airops
