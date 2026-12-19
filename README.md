@@ -197,6 +197,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Lapel](https://lapelshot.com)** 🔄 - AI professional and LinkedIn headshots from one selfie; first one free
 - **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations and tilemaps from static images
 - **[SelfieForge](https://selfieforge.com)** 🔄 - 3 free daily AI headshots and dating profile photos from one selfie, no subscription
+- **[Images Upscale](https://www.images-upscale.com/en/image-upscaler)** 🔄 - AI 2x/4x image upscaler preserving 32-bit PNG alpha, batch 50 ZIP, and 2 free daily credits
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
