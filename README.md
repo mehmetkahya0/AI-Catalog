@@ -643,6 +643,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SpokesX](https://www.spokesx.com)** 💰 - AI spokesperson video workspace with reusable AI actors, brand assets, and review workflow
 - **[Magic Hour](https://magichour.ai)** 🔄 - Browser-based AI video, image, and audio studio for image-to-video, lip sync, and video API
 - **[Marly Studio](https://marly.studio)** 🆕🔄 - Free VOD-to-Shorts clipper for Twitch, Kick and TikTok streams; 4h/week free, no signup
+- **[Caught](https://caught.studio)** 🔄 - Clips Twitch, Kick and YouTube streams live: AI picks moments, sends captioned 9:16 clips
 
 #### 🆕 Emerging Platforms
 - **[Haiper AI](https://haiper.ai)** 🆕🔄 - Fast video generation
