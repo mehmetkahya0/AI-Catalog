@@ -558,6 +558,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[TimedSubs](https://timedsubs.com/en)** 🔄 - Aligns a script with a voiceover to create timed subtitles for SRT and VTT export
 #### 🎙️ Voice & Speech
 - **[Free Speech to Text](https://free-speech-to-text.web-free.site/)** 🆓 - In-browser Whisper transcription with word timestamps and TXT/SRT export, no upload
+- **[NeverUpload](https://neverupload.ai/tools/audio-to-text)** 🆕🆓 - Transcribes audio and video to text on your device, with no upload or signup
 - **[ElevenLabs](https://elevenlabs.io)** 🔄 - Advanced AI voice synthesis
 - **[Murf](https://murf.ai)** 🔄 - AI voice generator for content
 - **[Speechify](https://speechify.com)** 🔄 - Text-to-speech with natural voices
