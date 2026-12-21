@@ -578,6 +578,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AI Mashup Maker](https://aimashupmaker.com/)** 🔄 - Mix vocals and backing tracks in the browser, with optional AI stem separation
 - **[Adobe Podcast](https://podcast.adobe.com)** 🆓 - AI audio enhancement
 - **[Krisp](https://krisp.ai)** 🔄 - AI noise cancellation
+- **[Producer CLI](https://github.com/AceDataCloud/ProducerCLI)** 💰 - Separate vocals and instruments from a track and retrieve the result by task ID
 - **[Descript](https://descript.com)** 🔄 - AI-powered audio editing
 - **[Transcribe Video: To The Text](https://video2text.ttt.so)** 🆕🔄 - iOS video/YouTube/Vimeo/live-voice transcription with speaker split & Summarize
 - **[Cleanvoice](https://cleanvoice.ai)** 🔄 - Remove filler words automatically
