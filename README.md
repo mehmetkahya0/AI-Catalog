@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 19, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 21, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 19, 2026
+- **Last Updated**: December 21, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -495,7 +495,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Runheed](https://runheed.com)** 💰 - Error tracking your coding agent reads over MCP: stack traces, breadcrumbs, resolve with the fix
 - **[Anansi Haven](https://anansi-haven.anansidata.workers.dev/)** 🔄 - Remote MCP server giving AI agents persistent memory, rooms, messages and tool search
 - **[ai-panel](https://github.com/ai-dashboad/ai-panel)** 🆓 - Self-hosted AI API gateway with OpenAI and Anthropic compatibility
-- **[Lidnight](https://lidnight.app/en/?from=sad-c-aicat)** 🔄 - macOS menu bar app for Claude Code & Codex: keeps lid-closed MacBooks awake, phone approvals
+- **[Lidnight](https://lidnight.app/en/)** 🔄 - macOS menu bar app that keeps lid-closed MacBooks awake for Claude Code and Codex agents
 - **[Atlas Cloud](https://www.atlascloud.ai)** 💰 - AI API gateway: one key for LLM, image, video and audio models
 - **[looot](https://looot.ai)** 💰 - Pay-per-call business data API and MCP server for AI agents
 - **[Groundsocial](https://groundsocial.dev)** 💰 - Pay-per-call social and web data API and MCP server for AI agents, 77 platforms
@@ -518,7 +518,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)** 🆓 - Open-source linter for MCP configs and AI agent rules: CLI, GitHub Action and VS Code extension
 - **[AlphaOSINT MCP Servers](https://github.com/johnisanerd/alphaosint-mcp-servers)** 🔄 - Hosted MCP servers for AI agents: Google Jobs, Flights, Scholar, AI Overview, YouTube transcripts
 - **[Hemmingway Cloud](https://cloud.hemmingway.io)** 🔄 - OpenAI-compatible LLM API with fast Qwen and Hemmingway models, plus a hosted MCP server
-- **[FinHot](https://finhot.wangdada8208.xyz/en/agent)** 🆓 - AI-ranked China and global financial news summaries with free read-only MCP server and REST API
+- **[FinHot](https://finhot.wangdada8208.xyz/en/agent)** 🆓 - AI-ranked China and global financial news summaries with a free read-only MCP server and API
 - **[Archcore](https://github.com/archcore-ai/archcore)** 🆓 - Git-native context engineering and spec-driven development for AI coding agents
 - **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
 - **[GenMagic API](https://genmagic.co/pay-as-you-go-ai-api)** 🔄 - OpenAI-compatible pay-as-you-go API and MCP server for 450+ video, image, music and voice models
@@ -561,7 +561,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[TimedSubs](https://timedsubs.com/en)** 🔄 - Aligns a script with a voiceover to create timed subtitles for SRT and VTT export
 #### 🎙️ Voice & Speech
 - **[Free Speech to Text](https://free-speech-to-text.web-free.site/)** 🆓 - In-browser Whisper transcription with word timestamps and TXT/SRT export, no upload
-- **[NeverUpload](https://neverupload.ai/tools/audio-to-text)** 🆕🆓 - Transcribes audio and video to text on your device, with no upload or signup
+- **[NeverUpload](https://neverupload.ai/tools/audio-to-text)** 🆓 - Transcribes audio and video to text on your device, with no upload or signup
 - **[ElevenLabs](https://elevenlabs.io)** 🔄 - Advanced AI voice synthesis
 - **[Murf](https://murf.ai)** 🔄 - AI voice generator for content
 - **[Speechify](https://speechify.com)** 🔄 - Text-to-speech with natural voices
@@ -582,7 +582,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AI Mashup Maker](https://aimashupmaker.com/)** 🔄 - Mix vocals and backing tracks in the browser, with optional AI stem separation
 - **[Adobe Podcast](https://podcast.adobe.com)** 🆓 - AI audio enhancement
 - **[Krisp](https://krisp.ai)** 🔄 - AI noise cancellation
-- **[Producer CLI](https://github.com/AceDataCloud/ProducerCLI)** 💰 - Separate vocals and instruments from a track and retrieve the result by task ID
+- **[Producer CLI](https://github.com/AceDataCloud/ProducerCLI)** 💰 - AI music CLI: separate vocals and instruments from a track and fetch results by task ID
 - **[Descript](https://descript.com)** 🔄 - AI-powered audio editing
 - **[Transcribe Video: To The Text](https://video2text.ttt.so)** 🆕🔄 - iOS video/YouTube/Vimeo/live-voice transcription with speaker split & Summarize
 - **[Cleanvoice](https://cleanvoice.ai)** 🔄 - Remove filler words automatically
@@ -857,8 +857,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 
 - **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source AI tutor skill with source-grounded study plans and permission gates
 
-- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source tutor skill; source-grounded study plans, permission gates; own-material AI needs keys
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
 - **[Scholarcy](https://scholarcy.com)** 🔄 - Research paper summarizer
@@ -1043,7 +1043,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
 - **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you
 - **[PostWharf](https://postwharf.com)** 🔄 - Publishing API and MCP server for AI agents: one post to 10 social networks, a receipt for each
-- **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 18 networks, including Instagram, Facebook Pages and Threads, from ChatGPT or Claude; free except X (5 cents a post, 75 cents with a link)
+- **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 18 networks incl. Instagram, Facebook and Threads from ChatGPT or Claude
 - **[Hearl](https://hearl.org)** 🔄 - Collects posts about your product from X, Reddit and HN; AI triage, owners and due dates
 - **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Reddit marketing platform and REST API with free AI brand diagnostics and subreddit rule checks
 
@@ -1053,14 +1053,14 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### ⚡ Personal Assistants
 - **[Notion AI](https://notion.so/ai)** 💰 - AI-powered note-taking and organization
 - **[Remio](https://remio.ai/)** 🔄 - Local-first AI knowledge base for personal context retrieval
-- **[ReMynd](https://remyndai.com)** 🔄 - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support
+- **[ReMynd](https://remyndai.com)** 🔄 - macOS app giving you and your AI agents local photographic memory, with local transcription and MCP
 - **[AFFiNE](https://affine.pro)** 🔄 - Open-source, local-first knowledge base with AI for docs, whiteboards and databases
 - **[Todoist](https://todoist.com)** 🔄 - Task management with AI assistance
 - **[Motion](https://usemotion.com)** 💰 - AI calendar and task planner
 - **[CareerBoom](https://careerboom.ai)** 🔄 - AI career agent that finds jobs, tailors resumes and cover letters, and applies with your approval
 - **[NeverApply](https://neverapply.co)** 🔄 - AI job-search agent: matches jobs, tailors resumes, and applies with your approval.
 - **[CookLLM](https://cookllm.com/en/jobs/match)** 💰 - AI job matcher: emails new AI jobs from 1,300+ companies, scored against your resume
-- **[Find Similar Jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs)** 🆕🔄 - Claude skill that finds open jobs like one posting you love, checked on each employer's careers site
+- **[Find Similar Jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs)** 🔄 - Claude skill that finds open jobs like one posting you love, checked on each employer's careers site
 - **[Telo](https://telo.ferryman.app/)** 🔄 - AI health coach: summarizes Apple Health data and answers questions on sleep and workouts
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
