@@ -518,6 +518,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)** 🆓 - Open-source linter for MCP configs and AI agent rules: CLI, GitHub Action and VS Code extension
 - **[AlphaOSINT MCP Servers](https://github.com/johnisanerd/alphaosint-mcp-servers)** 🔄 - Hosted MCP servers for AI agents: Google Jobs, Flights, Scholar, AI Overview, YouTube transcripts
 - **[Hemmingway Cloud](https://cloud.hemmingway.io)** 🔄 - OpenAI-compatible LLM API with fast Qwen and Hemmingway models, plus a hosted MCP server
+- **[FinHot](https://finhot.wangdada8208.xyz/en/agent)** 🆓 - AI-ranked China and global financial news summaries with free read-only MCP server and REST API
 - **[Archcore](https://github.com/archcore-ai/archcore)** 🆓 - Git-native context engineering and spec-driven development for AI coding agents
 - **[Atlara](https://atlara.ai)** 💰 - Local-first, OpenAI-compatible API: one key for open models plus Claude, GPT and Gemini
 - **[GenMagic API](https://genmagic.co/pay-as-you-go-ai-api)** 🔄 - OpenAI-compatible pay-as-you-go API and MCP server for 450+ video, image, music and voice models
