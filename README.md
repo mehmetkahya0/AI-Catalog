@@ -611,6 +611,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Imagera](https://imagera.ai)** 💰 - Multi-model AI video and image studio with Character IDs for consistent faces and products
 - **[H3 MiniMax](https://h3minimax.com/)** 🔄 - Turn a text prompt or a photo into a short AI video with the MiniMax H3 model
 - **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance, Kling and Wan videos, with the price shown first
+- **[Everygen](https://everygen.ai)** 🆕💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
