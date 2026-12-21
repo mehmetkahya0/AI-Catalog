@@ -709,6 +709,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Quock](https://apps.apple.com/app/quock/id6785608333)** 🆓 - Open-source iPhone app to chat with Ollama Cloud models using your ollama.com account
 - **[Okroh](https://okroh.com)** 🆕🆓 - Private AI chat for Mac and Windows; chats and memory stay encrypted on your computer
 - **[Unrestrictable](https://unrestrictable.ai)** 🔄 - AI chat across 300+ models, plus images and video; 10 free turns with no sign-up
+- **[TaoTalk AI](https://taoapex.com/en/products/talk/)** 🔄 - AI companion chat for iOS with long-term memory for roleplay and language practice
 
 #### 🌐 Browser Integration
 - **[Brave Search](https://search.brave.com)** 🆓 - Privacy-focused search with AI
