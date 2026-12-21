@@ -1014,6 +1014,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Taskade](https://www.taskade.com)** 🔄 - AI workspace with agents, automations, auto model routing, and your own AI provider keys
 
 #### 📈 Marketing & Growth
+- **[B2B Influencers](https://b2binfluencer.marketing/)** 🆓 - Compare B2B creators using AI-assisted summaries of their public posts
 - **[Jasper](https://jasper.ai)** 💰 - AI content marketing platform
 - **[HubSpot](https://hubspot.com)** 🔄 - CRM with AI features
 - **[Lead Scorer](https://lead-scorer.com/docs/mcp)** 🔄 - Monitor markets, schedule LinkedIn posts, score leads, and track deals with AI agents
