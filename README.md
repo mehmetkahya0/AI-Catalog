@@ -1038,7 +1038,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Pipeyield](https://pipeyield.com)** 🔄 - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding
 - **[Sprites](https://www.sprites.ai)** 💰 - AI marketing agent that runs your ads and SEO, with every change approved by you
 - **[PostWharf](https://postwharf.com)** 🔄 - Publishing API and MCP server for AI agents: one post to 10 social networks, a receipt for each
-- **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 15 networks from ChatGPT or Claude; free except X (5¢ a post, 75¢ with a link)
+- **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 18 networks, including Instagram, Facebook Pages and Threads, from ChatGPT or Claude; free except X (5 cents a post, 75 cents with a link)
 - **[Hearl](https://hearl.org)** 🔄 - Collects posts about your product from X, Reddit and HN; AI triage, owners and due dates
 - **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Reddit marketing platform and REST API with free AI brand diagnostics and subreddit rule checks
 
