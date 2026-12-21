@@ -1048,6 +1048,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### ⚡ Personal Assistants
 - **[Notion AI](https://notion.so/ai)** 💰 - AI-powered note-taking and organization
 - **[Remio](https://remio.ai/)** 🔄 - Local-first AI knowledge base for personal context retrieval
+- **[ReMynd](https://remyndai.com)** 🔄 - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support
 - **[AFFiNE](https://affine.pro)** 🔄 - Open-source, local-first knowledge base with AI for docs, whiteboards and databases
 - **[Todoist](https://todoist.com)** 🔄 - Task management with AI assistance
 - **[Motion](https://usemotion.com)** 💰 - AI calendar and task planner
