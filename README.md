@@ -487,6 +487,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Datacircle](https://datacircle.dev)** 🆓 - API and MCP server that let AI agents find the best GTM APIs ([API](https://api.datacircle.dev/v1))
 - **[UI Verify](https://uiverify.ai)** 🔄 - Visual regression testing with an AI judge that triages UI diffs
 - **[BetterToken](https://bettertoken.ai)** 💰 - LLM API gateway: one key for Claude, GPT, DeepSeek, Qwen, Kimi and GLM
+- **[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** 🆓 - Local Rust CLI that compresses LLM prompts and context to save tokens
+- 
 - **[Kunavo](https://kunavo.com)** 💰 - Prepaid AI model API gateway with per-key usage costs and CSV exports
 - **[Scalekit](https://scalekit.com)** 🔄 - AI agent integration platform: 600+ connectors, 35,000+ tools, per-user OAuth
 - **[Model Salt](https://modelsalt.com)** 🆓 - MCP server that gives a model outside random choices so one prompt gives varied answers
