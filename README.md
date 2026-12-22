@@ -489,6 +489,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BetterToken](https://bettertoken.ai)** 💰 - LLM API gateway: one key for Claude, GPT, DeepSeek, Qwen, Kimi and GLM
 - **[Kunavo](https://kunavo.com)** 💰 - Prepaid AI model API gateway with per-key usage costs and CSV exports
 - **[Scalekit](https://scalekit.com)** 🔄 - AI agent integration platform: 600+ connectors, 35,000+ tools, per-user OAuth
+- **[MixAI](https://imixai.xyz)** 💰 - Compare model prices by routing group and call LLMs through an OpenAI-compatible API
 - **[Model Salt](https://modelsalt.com)** 🆓 - MCP server that gives a model outside random choices so one prompt gives varied answers
 - **[Keenable](https://keenable.ai)** 🔄 - Web search and page-fetch API and MCP server for AI agents, with a keyless free tier
 - **[MartLLM](https://martllm.com)** 💰 - One OpenAI/Anthropic-compatible API key for text, image, video, music and speech models
