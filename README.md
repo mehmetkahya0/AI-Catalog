@@ -205,6 +205,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Breatic](https://github.com/orime-org/breatic)** 🔄 - Real-time collaborative AI documents and canvases for creative teams
 - **[Microsoft Designer](https://designer.microsoft.com)** 🔄 - AI-powered design tool
 - **[Fotor AI](https://www.fotor.com/features/ai-image-generator/)** 🔄 - Online photo editor with AI
+- **[Refto](https://refto.one/)** 💰 - Native macOS visual inspiration & screenshot library with local on-device AI color and semantic search (plus free browser clipper)
 
 ---
 
