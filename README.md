@@ -180,6 +180,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Stayput Background Remover](https://stayput.dev/tools/remove-background)** 🆓 - Open-source in-browser background remover; photos are not uploaded, saves a transparent PNG
 - **[AI Image to Image](https://aimagetoimage.com)** 🔄 - AI image-to-image editor: upload a photo, describe the edit, download with no watermark
 - **[Plykit](https://plykit.ai/kdp/coloring-book-maker)** 🔄 - Generate coloring pages and assemble KDP books with covers and PDF export
+- **[BookCoversLab AI Coloring Page Generator](https://bookcoverslab.com/ai-coloring-page-generator)** 🔄 - Prompt to a printable line-art coloring PNG at KDP trim sizes; first page free after login
 - **[Recraft AI](https://app.recraft.ai)** 🔄 - Vector and brand-focused generation
 - **[Krea AI](https://krea.ai)** 🆕🔄 - Real-time image generation
 - **[Magnific AI](https://magnific.ai)** 🆕💰 - AI image upscaling and enhancement
