@@ -531,6 +531,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[MakersMCP](https://makersmcp.com)** 🔄 - MCP server with open-source kits for agents: brand kits, screenshots, launch films, captions
 - **[Rubk](https://rubk.ai/)** 🆓 - API gateway for OpenAI and Gemini models with per-key model and IP restrictions
 - **[Points & Stays MCP](https://pointsandstays.com/)** 🆓 - Keyless travel fine-print MCP server & CC BY 4.0 open datasets for AI agents
+- **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents with versioned files, search, and cited memory over MCP
 
 ## Low Code - no code Tools
 - Magicform
