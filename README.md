@@ -198,6 +198,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[FrameSprite](https://www.framesprite.com/)** 🔄 - Generate transparent sprite sheets, 2D animations and tilemaps from static images
 - **[SelfieForge](https://selfieforge.com)** 🔄 - 3 free daily AI headshots and dating profile photos from one selfie, no subscription
 - **[Images Upscale](https://www.images-upscale.com/en/image-upscaler)** 🔄 - AI 2x/4x image upscaler with 32-bit PNG alpha support and batch ZIP export
+- **[UpscaleNest](https://upscalenest.runlocaltools.com/)** 🔄 - Free on-device AI image upscaler: 2x/4x Real-ESRGAN, no upload or watermark
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
