@@ -1046,6 +1046,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 18 networks incl. Instagram, Facebook and Threads from ChatGPT or Claude
 - **[Hearl](https://hearl.org)** 🔄 - Collects posts about your product from X, Reddit and HN; AI triage, owners and due dates
 - **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Reddit marketing platform and REST API with free AI brand diagnostics and subreddit rule checks
+- **[Seonix](https://seonix.ai)** 🔄 - Plans, writes and publishes SEO articles and checks if ChatGPT and Gemini name your brand
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
