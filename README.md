@@ -934,6 +934,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Photo Tool Shed Background Remover](https://phototoolshed.com/background-remover/)** 🆓 - Removes backgrounds locally with AI, with edge touchups and transparent PNG export
 - **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)** 🆕🔄 - Upload a room photo; AI suggests public-domain paintings, sizes and frames, printed to order
 - **[SellVivid](https://sellvivid.com)** 🔄 - AI marketplace product photo sets from one image, with image requirement checks
+- **[PixGT](https://www.pixgt.cn)** 🔄 - AI e-commerce product scenes, virtual try-on, model swap, and showcase videos
 
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
