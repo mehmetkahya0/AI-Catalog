@@ -1020,6 +1020,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tome](https://tome.app)** 🔄 - AI-powered storytelling
 - **[Beautiful.ai](https://beautiful.ai)** 🔄 - Smart presentation software
 - **[Inplain](https://inplain.app)** 🔄 - Turns AI output into editable decks, reports and dashboards shared as live links
+- **[Pagora](https://trypagora.com)** 🔄 - Turns PDFs, docs, notes, and rough PPTX into slide decks to present online or export editable .pptx
 
 #### 💼 Operations & Management
 - **[Notion AI](https://notion.so/ai)** 💰 - AI-powered workspace
