@@ -541,6 +541,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Rubk](https://rubk.ai/)** 🆓 - API gateway for OpenAI and Gemini models with per-key model and IP restrictions
 - **[Points & Stays MCP](https://pointsandstays.com/)** 🆓 - Keyless travel fine-print MCP server & CC BY 4.0 open datasets for AI agents
 - **[traceroot](https://traceroot.ai)** 🔄 - Open-source tracing, LLM-judge detectors and evals for AI agents in production
+- **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents with versioned files, search, and cited memory over MCP
 
 ## Low Code - no code Tools
 - Magicform
