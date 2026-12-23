@@ -379,6 +379,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[KoboldAI](https://github.com/henk717/KoboldAI)** 🆓 - Open-source story writing AI
 - **[Writesparkle.ai](https://writesparkle.ai)** 🔄 - Creative writing assistant
 - **[Asterix Writer](https://asterixwriter.com)** 🔄 - Fiction and story writing
+- **[Quarry MCP](https://thestoryshack.com/writer/ai-assisted-writing/)** 🔄 - Check drafts against character notes with a connected AI assistant
 - **[ImagineYourBook](https://www.imagineyourbook.com/)** 💰 - Plans, drafts, and rewrites full-length books in your voice, with EPUB and Word export
 - **[CoverNice](https://covernice.com)** 🔄 - KDP-safe book covers: five directions, real spine width, print-ready wrap PDF
 - **[Doodara](https://www.doodara.com)** 🔄 - Turns a story idea or a child's photo into an illustrated kids' picture book
