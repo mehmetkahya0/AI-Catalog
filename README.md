@@ -453,6 +453,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AI-Driven Dev](https://github.com/ai-driven-dev/framework)** 🆓 - Framework that helps engineering teams go from idea to draft pull request with AI
 - **[PzzaCode](https://github.com/pzzaworks/pzza-code)** 🆓 - Desktop app running 29 coding agent CLIs in tmux-backed tiles, with worktree tasks and Best of N
 - **[Mel](https://openmel.dev)** 🆕🔄 - The agentic terminal: AI agents plan, write, test and ship code with your approval
+- **[Superagent](https://github.com/pungme/superagent-desktop)** 🆓 - Desktop app running Claude Code, Codex and Antigravity agents in parallel git worktrees
 
 #### 💻 Code Assistants
 - **[GitHub Copilot](https://github.com/features/copilot)** 💰 - AI pair programmer from GitHub
