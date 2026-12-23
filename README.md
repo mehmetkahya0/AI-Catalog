@@ -303,6 +303,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SummarizAI](https://summarizai.ink)** 🔄 - Chrome extension: YouTube summary, chapters, chat, Study flashcards
 - **[ChatGPT for YouTube](https://chrome.google.com/webstore/detail/chatgpt-for-youtube/ocbklpkcikpidkleacbohkobinlilgbd)** 🆓 - Browser extension
 - **[tl;dv](https://tldv.io)** 🔄 - Meeting and video call summarizer
+- **[Lansy Notetaker](https://lansy.ai/desk)** 🔄 - Records calls on Mac and Windows without a bot, reports decisions and tasks
 - **[getyoutubetranscript.com](https://getyoutubetranscript.com)** 🔄 - Free API and MCP server for YouTube transcripts, search and playlist data
 - **[ORANO](https://oranoai.com)** 🔄 - Turns saved Reels, TikToks and YouTube videos into summaries and step-by-step plans
 
