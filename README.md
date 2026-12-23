@@ -319,6 +319,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
 - **[PdfWord](https://pdfwordtools.pages.dev)** 🆓 - Browser PDF toolkit with AI summarize and extract (Gemini); most tools run client-side
 - **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel, with tables and math
+- **[Cue Office](https://cueoffice.ai/)** 🔄 - Native desktop Office (Word, Excel, PowerPoint) and PDF suite for Windows and macOS; free document viewing with paid Premium editing, export, and AI workflows
+- **[PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)** 🔄 - iOS and Android app (1M+ Google Play installs) turning PDFs and papers into AI audio podcasts, structured notes, and visual digests
 
 #### 🌐 Web & General Content
 - **[Recall](https://www.getrecall.ai/)** 🔄 - Summarize anything, forget nothing
@@ -331,6 +333,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Loopin AI](https://www.loopinhq.com/)** 🔄 - Meeting summarizer and workspace
 - **[Zoom IQ](https://support.zoom.us/hc/en-us/articles/5233815128461-Getting-started-with-Zoom-IQ-for-Sales)** 💰 - Zoom's AI assistant
 - **[One AI](https://www.oneai.com)** 🔄 - Business text analysis
+- **[Cue by Sophon](https://heycue.io/)** 🔄 - Local-first AI meeting notes, live transcription, and voice dictation for macOS and Windows with on-device Gemma 4 support (featured in Google DeepMind Gemmaverse)
 
 #### 📊 Specialized Tools
 - **[Dataspot](https://Dataspot.ai)** 🔄 - Data analysis summaries
