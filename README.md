@@ -743,6 +743,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - ChatGPT Writer
 - AI Email Writer
 - Mentioned
+- **[FirstSales](https://firstsales.io/)** 💰 - AI SDR for cold email with mailbox warm-up and health checks
 
 ## Fun Tools
 - Piggy Magic
