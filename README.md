@@ -542,6 +542,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Points & Stays MCP](https://pointsandstays.com/)** 🆓 - Keyless travel fine-print MCP server & CC BY 4.0 open datasets for AI agents
 - **[traceroot](https://traceroot.ai)** 🔄 - Open-source tracing, LLM-judge detectors and evals for AI agents in production
 - **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents with versioned files, search, and cited memory over MCP
+- **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
 
 ## Low Code - no code Tools
 - Magicform
