@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 21, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 23, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 21, 2026
+- **Last Updated**: December 23, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -164,7 +164,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Pixonara](https://pixonara.com)** 🔄 - Browser workspace for AI images and short videos from prompts or references
 - **[Eimu](https://eimu.art)** 🔄 - Online GPT Image 2 & Nano Banana Pro image generator, no API key or relay setup required
 - **[Ideogram 3.0](https://ideogram.ai)** 🆕🔄 - Best text rendering in images (March 2025)
-- **[LightCanvas AI](https://lightcanvasai.com/en/free-transparent-png-generator/)** 🔄 - Generate standalone PNG assets on a transparent background from a text prompt
+- **[LightCanvas AI](https://lightcanvasai.com/en/free-transparent-png-generator/)** 🔄 - Generates standalone PNG assets on a transparent background from a text prompt
 - **[Reve Image](https://reve.ai)** 🆕🔄 - Strong prompt adherence (March 2025)
 - **[DreamStudio](https://dreamstudio.ai)** 🔄 - Stability AI's official interface
 - **[NightCafe](https://nightcafe.studio)** 🔄 - Community-focused platform
@@ -182,7 +182,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Stayput Background Remover](https://stayput.dev/tools/remove-background)** 🆓 - Open-source in-browser background remover; photos are not uploaded, saves a transparent PNG
 - **[AI Image to Image](https://aimagetoimage.com)** 🔄 - AI image-to-image editor: upload a photo, describe the edit, download with no watermark
 - **[Plykit](https://plykit.ai/kdp/coloring-book-maker)** 🔄 - Generate coloring pages and assemble KDP books with covers and PDF export
-- **[BookCoversLab AI Coloring Page Generator](https://bookcoverslab.com/ai-coloring-page-generator)** 🔄 - Prompt to a printable line-art coloring PNG at KDP trim sizes; first page free after login
+- **[BookCoversLab AI Coloring Page Generator](https://bookcoverslab.com/ai-coloring-page-generator)** 🔄 - Turns prompts into printable line-art coloring PNGs at KDP trim sizes
 - **[Recraft AI](https://app.recraft.ai)** 🔄 - Vector and brand-focused generation
 - **[Krea AI](https://krea.ai)** 🆕🔄 - Real-time image generation
 - **[Magnific AI](https://magnific.ai)** 🆕💰 - AI image upscaling and enhancement
@@ -209,7 +209,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Breatic](https://github.com/orime-org/breatic)** 🔄 - Real-time collaborative AI documents and canvases for creative teams
 - **[Microsoft Designer](https://designer.microsoft.com)** 🔄 - AI-powered design tool
 - **[Fotor AI](https://www.fotor.com/features/ai-image-generator/)** 🔄 - Online photo editor with AI
-- **[Refto](https://refto.one/)** 💰 - Native macOS visual inspiration & screenshot library with local on-device AI color and semantic search (plus free browser clipper)
+- **[Refto](https://refto.one/)** 💰 - macOS visual inspiration library with local on-device AI color and semantic search
 
 ---
 
@@ -308,7 +308,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SummarizAI](https://summarizai.ink)** 🔄 - Chrome extension: YouTube summary, chapters, chat, Study flashcards
 - **[ChatGPT for YouTube](https://chrome.google.com/webstore/detail/chatgpt-for-youtube/ocbklpkcikpidkleacbohkobinlilgbd)** 🆓 - Browser extension
 - **[tl;dv](https://tldv.io)** 🔄 - Meeting and video call summarizer
-- **[Lansy Notetaker](https://lansy.ai/desk)** 🔄 - Records calls on Mac and Windows without a bot, reports decisions and tasks
+- **[Lansy Notetaker](https://lansy.ai/desk)** 🔄 - Records Mac and Windows calls without a bot, then reports decisions and tasks
 - **[getyoutubetranscript.com](https://getyoutubetranscript.com)** 🔄 - Free API and MCP server for YouTube transcripts, search and playlist data
 - **[ORANO](https://oranoai.com)** 🔄 - Turns saved Reels, TikToks and YouTube videos into summaries and step-by-step plans
 
@@ -319,8 +319,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
 - **[PdfWord](https://pdfwordtools.pages.dev)** 🆓 - Browser PDF toolkit with AI summarize and extract (Gemini); most tools run client-side
 - **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel, with tables and math
-- **[Cue Office](https://cueoffice.ai/)** 🔄 - Native desktop Office (Word, Excel, PowerPoint) and PDF suite for Windows and macOS; free document viewing with paid Premium editing, export, and AI workflows
-- **[PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)** 🔄 - iOS and Android app (1M+ Google Play installs) turning PDFs and papers into AI audio podcasts, structured notes, and visual digests
+- **[Cue Office](https://cueoffice.ai/)** 🔄 - Native Word, Excel, PowerPoint and PDF suite for Windows and macOS with AI workflows
+- **[PDF AI Digest](https://sophoninc.com/pdf-ai)** 🔄 - iOS and Android app turning PDFs and papers into AI podcasts, notes and visual digests
 
 #### 🌐 Web & General Content
 - **[Recall](https://www.getrecall.ai/)** 🔄 - Summarize anything, forget nothing
@@ -333,7 +333,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Loopin AI](https://www.loopinhq.com/)** 🔄 - Meeting summarizer and workspace
 - **[Zoom IQ](https://support.zoom.us/hc/en-us/articles/5233815128461-Getting-started-with-Zoom-IQ-for-Sales)** 💰 - Zoom's AI assistant
 - **[One AI](https://www.oneai.com)** 🔄 - Business text analysis
-- **[Cue by Sophon](https://heycue.io/)** 🔄 - Local-first AI meeting notes, live transcription, and voice dictation for macOS and Windows with on-device Gemma 4 support (featured in Google DeepMind Gemmaverse)
+- **[Cue by Sophon](https://heycue.io/)** 🔄 - Local-first AI meeting notes, transcription and dictation for macOS and Windows with on-device Gemma
 
 #### 📊 Specialized Tools
 - **[Dataspot](https://Dataspot.ai)** 🔄 - Data analysis summaries
@@ -470,9 +470,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tabnine](https://tabnine.com)** 🔄 - AI assistant for software developers
 - **[Amazon Q Developer](https://aws.amazon.com/q/developer/)** 🆕🔄 - AWS coding companion
 - **[Imagera Code](https://imagera.ai/code)** 💰 - Terminal AI coding agent with Claude, GPT, Gemini and hundreds more models on one plan
-- **[Trodden](https://github.com/pzzaworks/trodden)** 🆕🆓 - CLI that finds files coding agents looked for in vain and writes signs to the real ones
-- **[Byheart](https://github.com/pzzaworks/byheart)** 🆕🆓 - CLI that checks imports a coding agent wrote from memory against installed packages
-- **[Unsaid](https://github.com/pzzaworks/unsaid)** 🆕🆓 - CLI that gives one prompt to several coding agents and lists what it left open
+- **[Trodden](https://github.com/pzzaworks/trodden)** 🆓 - CLI that finds files coding agents looked for in vain and writes signs to the real ones
+- **[Byheart](https://github.com/pzzaworks/byheart)** 🆓 - CLI that checks imports a coding agent wrote from memory against installed packages
+- **[Unsaid](https://github.com/pzzaworks/unsaid)** 🆓 - CLI that gives one prompt to several coding agents and lists what it left open
 
 #### � Open Source Tools
 - **[Continue](https://continue.dev)** 🆕🆓 - Open-source VS Code/JetBrains assistant
@@ -546,7 +546,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Rubk](https://rubk.ai/)** 🆓 - API gateway for OpenAI and Gemini models with per-key model and IP restrictions
 - **[Points & Stays MCP](https://pointsandstays.com/)** 🆓 - Keyless travel fine-print MCP server & CC BY 4.0 open datasets for AI agents
 - **[traceroot](https://traceroot.ai)** 🔄 - Open-source tracing, LLM-judge detectors and evals for AI agents in production
-- **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents with versioned files, search, and cited memory over MCP
+- **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents: versioned files, search and cited memory over MCP
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
 
 ## Low Code - no code Tools
@@ -587,7 +587,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit and Parakeet models
 - **[Lector](https://lector.page)** 🔄 - Offline Android EPUB and PDF reader with 29 on-device AI voices across 11 languages
 - **[60db](https://60db.ai/)** 🔄 - Text to speech, speech to text and voice cloning API for voice agents
-- **[WaveOrbit](https://waveorbit.runlocaltools.com/)** 🔄 - On-device Whisper transcription for audio and video to TXT, SRT or VTT; no upload
+- **[WaveOrbit](https://waveorbit.runlocaltools.com/)** 🔄 - On-device Whisper transcription of audio and video to TXT, SRT or VTT; no upload
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
@@ -613,8 +613,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Vidmoat](https://www.vidmoat.com)** 🔄 - Hosted AI video editor: edit by chat on a real timeline, render MP4
 - **[PalaPili](https://palapili.com/)** 🔄 - AI image and video studio with an infinite canvas for branching and comparing iterations
 - **[AxiomStory](https://axiomstory.com/)** 🔄 - AI video studio: script or story chapter to short video, same characters in every shot
-- **[Looptake](https://looptake.com)** 🔄 - Open-source AI video studio with every Higgsfield feature. Make clips, ads, music videos and series
-- **[MakeAIVideo](https://makeaivideo.ai)** 🔄 - Browser-based AI video generator for creating short-form marketing and social media videos
+- **[Looptake](https://looptake.com)** 🔄 - Open-source AI video studio for clips, ads, music videos and series
+- **[MakeAIVideo](https://makeaivideo.ai)** 🔄 - Browser-based AI video generator for short marketing and social media videos
 #### 🔥 Professional Video Tools
 - **[Gemini Omni](https://gemini.google.com)** 🆕🔄 - Google's any-to-any model, starting with video generation (2026)
 - **[Seedance 2.5](https://seed.bytedance.com)** 🆕🔄 - ByteDance's model for 30-second multi-reference videos (July 2026)
@@ -632,7 +632,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Imagera](https://imagera.ai)** 💰 - Multi-model AI video and image studio with Character IDs for consistent faces and products
 - **[H3 MiniMax](https://h3minimax.com/)** 🔄 - Turn a text prompt or a photo into a short AI video with the MiniMax H3 model
 - **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance, Kling and Wan videos, with the price shown first
-- **[Everygen](https://everygen.ai)** 🆕💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
+- **[Everygen](https://everygen.ai)** 💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
@@ -881,6 +881,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
 - **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source AI tutor skill with source-grounded study plans and permission gates
+- **[Adun](https://adun.dev/)** 💰 - AI tutor that checks your reasoning and gives you a new problem to try
 
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
@@ -1036,7 +1037,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tome](https://tome.app)** 🔄 - AI-powered storytelling
 - **[Beautiful.ai](https://beautiful.ai)** 🔄 - Smart presentation software
 - **[Inplain](https://inplain.app)** 🔄 - Turns AI output into editable decks, reports and dashboards shared as live links
-- **[Pagora](https://trypagora.com)** 🔄 - Turns PDFs, docs, notes, and rough PPTX into slide decks to present online or export editable .pptx
+- **[Pagora](https://trypagora.com)** 🔄 - Turns PDFs, docs and notes into slide decks you can present or export as editable PPTX
 
 #### 💼 Operations & Management
 - **[Notion AI](https://notion.so/ai)** 💰 - AI-powered workspace
@@ -1071,7 +1072,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Chime Scheduler](https://schedule.getchime.co)** 🔄 - Schedule posts to 18 networks incl. Instagram, Facebook and Threads from ChatGPT or Claude
 - **[Hearl](https://hearl.org)** 🔄 - Collects posts about your product from X, Reddit and HN; AI triage, owners and due dates
 - **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Reddit marketing platform and REST API with free AI brand diagnostics and subreddit rule checks
-- **[Seonix](https://seonix.ai)** 🔄 - Plans, writes and publishes SEO articles and checks if ChatGPT and Gemini name your brand
+- **[Seonix](https://seonix.ai)** 🔄 - Plans, writes and publishes SEO articles and checks if AI chatbots name your brand
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
