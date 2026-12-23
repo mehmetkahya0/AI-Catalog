@@ -148,6 +148,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Leonardo.ai](https://leonardo.ai)** 🔄 - Fine-tuned models for different art styles
 - **[RenderFlow AI](https://renderflowai.com)** 🆕🔄 - Multi-model platform with GPT-Image-1, Imagen 4, Flux Pro Ultra, Midjourney, Kling & Veo3
 - **[Serplux](https://serplux.com/premium/agent/blog-image-generator)** 🔄 - Generate blog images from a URL or written content
+- **[ImagineArt](https://www.imagine.art)** 💰 - AI image and video generation from text prompts
 
 #### 🆓 Free & Open Source
 - **[Stable Diffusion 3.5](https://stability.ai)** 🆕🆓 - Latest open-source foundation model
