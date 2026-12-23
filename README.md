@@ -575,6 +575,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit and Parakeet models
 - **[Lector](https://lector.page)** 🔄 - Offline Android EPUB and PDF reader with 29 on-device AI voices across 11 languages
 - **[60db](https://60db.ai/)** 🔄 - Text to speech, speech to text and voice cloning API for voice agents
+- **[WaveOrbit](https://waveorbit.runlocaltools.com/)** 🔄 - On-device Whisper transcription for audio and video to TXT, SRT or VTT; no upload
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
