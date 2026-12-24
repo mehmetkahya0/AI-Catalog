@@ -294,6 +294,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Vicuna](https://vicuna.lmsys.org)** 🆓 - UC Berkeley's ChatGPT alternative
 - **[WizardLM 2](https://github.com/nlpxucan/WizardLM)** 🆕🆓 - Improved instruction-following
 - **[CAEL](https://github.com/Vovala14/CAEL)** 🆕🆓 - Non-neural chat and reasoning assistant on CPU; ARC grid solver
+- [LynxFlow](https://www.lynxflow.co/) - Curated bilingual directory of 410 AI tools across 20 categories with daily link checks, open JSON API, and companion AI engineering blog ([blog.lynxflow.co/en/](https://blog.lynxflow.co/en/)).
 
 ---
 
