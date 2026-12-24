@@ -548,6 +548,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[traceroot](https://traceroot.ai)** 🔄 - Open-source tracing, LLM-judge detectors and evals for AI agents in production
 - **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents: versioned files, search and cited memory over MCP
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
+- **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding Agents like Claude Code, Codex and Cursor
 
 ## Low Code - no code Tools
 - Magicform
