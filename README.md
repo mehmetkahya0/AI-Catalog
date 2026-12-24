@@ -728,6 +728,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ChatGPT](https://chat.openai.com)** 🔄 - OpenAI's conversational AI
 - **[Claude](https://claude.ai)** 🔄 - Anthropic's AI assistant
 - **[Character AI](https://beta.character.ai/)** 🔄 - AI character conversations
+- **[Seb AI](https://sebaioffical.lovable.app)** 🔄 - Free AI chat, no sign-up; free S1/S2/Coder/S3, premium S4, API, tools+reasoning
 - **[Kissable](https://kissable.app)** 💰 - AI companion with persistent memory, photo/video generation, and community scenarios
 - **[Auferet](https://auferet.com/)** - AI game master for text adventures and tabletop RPGs with story memory
 - **[Poe](https://poe.com)** 🔄 - Multiple AI models in one platform
