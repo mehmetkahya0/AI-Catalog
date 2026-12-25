@@ -550,6 +550,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents: versioned files, search and cited memory over MCP
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
 - **[Firecrawl](https://firecrawl.dev)** 🔄 - Search, Scrape, MCP + [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer)
+- **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding Agents like Claude Code, Codex and Cursor
 
 ## Low Code - no code Tools
 - Magicform
