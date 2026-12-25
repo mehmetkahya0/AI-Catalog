@@ -154,6 +154,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Stable Diffusion 3.5](https://stability.ai)** 🆕🆓 - Latest open-source foundation model
 - **[Stable Diffusion XL](https://stability.ai)** 🆓 - High-resolution generation
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** 🆕🆓 - Node-based workflow interface
+- **[Jopa](https://github.com/Vovala14/Jopa)** 🆕🆓 - Form-style front end for your own ComfyUI image and video workflows
 - **[Forge UI](https://github.com/lllyasviel/stable-diffusion-webui-forge)** 🆕🆓 - Optimized web UI fork
 - **[Fooocus](https://github.com/lllyasviel/Fooocus)** 🆓 - Simplified Stable Diffusion experience
 - **[Craiyon](https://www.craiyon.com)** 🆓 - Free and easy-to-use generator
