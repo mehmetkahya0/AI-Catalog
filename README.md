@@ -202,6 +202,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SelfieForge](https://selfieforge.com)** 🔄 - 3 free daily AI headshots and dating profile photos from one selfie, no subscription
 - **[Images Upscale](https://www.images-upscale.com/en/image-upscaler)** 🔄 - AI 2x/4x image upscaler with 32-bit PNG alpha support and batch ZIP export
 - **[UpscaleNest](https://upscalenest.runlocaltools.com/)** 🔄 - Free on-device AI image upscaler: 2x/4x Real-ESRGAN, no upload or watermark
+- **[QR Code AI](https://qrcode-ai.com/en-US/qr-code-art)** 🔄 - Turns a link and a text prompt into scannable QR code art
 
 #### 📱 Browser/Extension Tools
 - **[Canva AI](https://canva.com)** 🔄 - Integrated design platform with Dream Lab
