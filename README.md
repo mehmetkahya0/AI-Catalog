@@ -1093,6 +1093,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
 - **[Knovum](https://github.com/madebyzan/knovum)** 🆓 - Local-first knowledge base with on-device transcription, OCR and answers cited to the source
+- **[OfferWoo](https://offerwoo.com/en/)** 🔄 - Native macOS 15+ Apple Silicon real-time AI interview assistant grounded in your resume & JD
 
 #### 📧 Communication
 - **[Superhuman](https://superhuman.com)** 💰 - AI-powered email client
