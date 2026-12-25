@@ -1094,6 +1094,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
 - **[Knovum](https://github.com/madebyzan/knovum)** 🆓 - Local-first knowledge base with on-device transcription, OCR and answers cited to the source
 - **[OfferWoo](https://offerwoo.com/en/)** 🔄 - Native macOS 15+ Apple Silicon real-time AI interview assistant grounded in your resume & JD
+- **[Nuttle](https://nuttle.dev/en/)** 🔄 - Local library of posts, chats and videos you view, with AI tasks, briefs and an MCP server
 
 #### 📧 Communication
 - **[Superhuman](https://superhuman.com)** 💰 - AI-powered email client
