@@ -971,6 +971,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [Engage AI](https://chrome.google.com/webstore/detail/engage-ai-openai-gpt-for/nelhhkchoapcbpcgpmmiahfkcdhgecaf/related)
 - **[ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj)** 🆓 - Auto-continues ChatGPT replies after a set delay, with per-tab controls
 - **[ScreenHawk](https://screenhawk.rodneygainous.com/)** 🆓 - Drag a box over part of a tab, ask a question, get an OpenAI answer on the page
+- **[RAMen](https://chromewebstore.google.com/detail/ramen/lckfcnjgdfgkodanlilfgjkgelffgcii)** 🔄 - One memory shared by ChatGPT, Claude, Gemini and 8 more AI sites, with notes you can edit
 
 ## Deep Face & Deep Fake
 - [insightface.ai](https://insightface.ai)
