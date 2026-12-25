@@ -885,6 +885,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
 - **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source AI tutor skill with source-grounded study plans and permission gates
 - **[Adun](https://adun.dev/)** 💰 - AI tutor that checks your reasoning and gives you a new problem to try
+- **[Gauss Class / 高斯课堂](https://ai-teacher.me/)** 🔄 - AI tutor for junior-high geometry with synced voice, whiteboard and dynamic figures
 
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
