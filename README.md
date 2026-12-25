@@ -397,6 +397,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[WritingMate](https://writingmate.ai)** 🔄 - AI writing companion
 - **[Neural Newsletters](https://neuralnewsletters.com)** 🔄 - Newsletter generation
 - **[AltoRank](https://altorank.co)** 🔄 - Open-source SEO content software: keyword research and sourced article drafts
+- **[The SEO Agent](https://www.theseoagent.ai)** 💰 - Finds keywords, writes fact-checked articles, and publishes to WordPress, Webflow, Shopify, Ghost
 
 #### 🔧 Development & Technical Writing  
 - **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)** 🆓 - Local text generation interface
