@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 23, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 25, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 23, 2026
+- **Last Updated**: December 25, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -397,7 +397,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[WritingMate](https://writingmate.ai)** 🔄 - AI writing companion
 - **[Neural Newsletters](https://neuralnewsletters.com)** 🔄 - Newsletter generation
 - **[AltoRank](https://altorank.co)** 🔄 - Open-source SEO content software: keyword research and sourced article drafts
-- **[The SEO Agent](https://www.theseoagent.ai)** 💰 - Finds keywords, writes fact-checked articles, and publishes to WordPress, Webflow, Shopify, Ghost
+- **[The SEO Agent](https://www.theseoagent.ai)** 💰 - Finds keywords, writes fact-checked articles and publishes to WordPress, Webflow and Shopify
 
 #### 🔧 Development & Technical Writing  
 - **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)** 🆓 - Local text generation interface
@@ -550,8 +550,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[traceroot](https://traceroot.ai)** 🔄 - Open-source tracing, LLM-judge detectors and evals for AI agents in production
 - **[Mirabase](https://github.com/mirabase/mirabase)** 🆓 - Open-source context system for AI agents: versioned files, search and cited memory over MCP
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
-- **[Firecrawl](https://firecrawl.dev)** 🔄 - Search, Scrape, MCP + [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer)
-- **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding Agents like Claude Code, Codex and Cursor
+- **[Firecrawl](https://firecrawl.dev)** 🔄 - Web search, scraping and crawling API with an MCP server that turns sites into LLM-ready data
+- **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding agents like Claude Code, Codex and Cursor
 
 ## Low Code - no code Tools
 - Magicform
@@ -637,7 +637,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[H3 MiniMax](https://h3minimax.com/)** 🔄 - Turn a text prompt or a photo into a short AI video with the MiniMax H3 model
 - **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance, Kling and Wan videos, with the price shown first
 - **[Everygen](https://everygen.ai)** 💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
-- **[AIVD](https://aivd.ai)** 🆕💰 - Multi-model pay-per-clip AI video studio (Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0, 37+ models from $4.90) with live per-second cost benchmark & open CSV
+- **[AIVD](https://aivd.ai)** 💰 - Multi-model pay-per-clip AI video studio with Seedance, Veo, Kling and Wan, from $4.90
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
@@ -887,7 +887,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
 - **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source AI tutor skill with source-grounded study plans and permission gates
 - **[Adun](https://adun.dev/)** 💰 - AI tutor that checks your reasoning and gives you a new problem to try
-- **[Gauss Class / 高斯课堂](https://ai-teacher.me/)** 🔄 - AI tutor for junior-high geometry with synced voice, whiteboard and dynamic figures
+- **[Gauss Class](https://ai-teacher.me/)** 🔄 - AI tutor for junior-high geometry with synced voice, whiteboard and dynamic figures
 
 #### 📚 Research & Writing
 - **[Elicit](https://elicit.org)** 🔄 - AI research assistant
@@ -923,6 +923,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Deacon](https://heydeacon.com)** 🆕🔄 - AI support agent for websites that answers from your own docs
 - **[SPIRITT](https://spiritt.ai)** 💰 - AI agent with its own cloud computer that codes, deploys apps and runs sales, ops and admin work
 - **[Offhand MCP](https://offhandapp.com/mcp)** 🆓 - Free remote MCP server that lets Muse, ChatGPT, Gemini and other AI agents work together
+- **[WAR ROOM](https://getwarroom.vercel.app)** 💰 - AI VP that routes CEO orders to AI departments; spending and publishing need CEO approval
 
 #### 🆓 Open Source Agents
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** 🆓 - Local-first desktop AI workforce coordinated by a Commander through one chat
@@ -974,7 +975,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [Engage AI](https://chrome.google.com/webstore/detail/engage-ai-openai-gpt-for/nelhhkchoapcbpcgpmmiahfkcdhgecaf/related)
 - **[ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj)** 🆓 - Auto-continues ChatGPT replies after a set delay, with per-tab controls
 - **[ScreenHawk](https://screenhawk.rodneygainous.com/)** 🆓 - Drag a box over part of a tab, ask a question, get an OpenAI answer on the page
-- **[RAMen](https://chromewebstore.google.com/detail/ramen/lckfcnjgdfgkodanlilfgjkgelffgcii)** 🔄 - One memory shared by ChatGPT, Claude, Gemini and 8 more AI sites, with notes you can edit
+- **[RAMen](https://chromewebstore.google.com/detail/ramen/lckfcnjgdfgkodanlilfgjkgelffgcii)** 🔄 - Browser extension sharing one editable memory across ChatGPT, Claude, Gemini and more AI sites
 
 ## Deep Face & Deep Fake
 - [insightface.ai](https://insightface.ai)
@@ -1002,7 +1003,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Copyleaks](https://copyleaks.com)** 🔄 - AI content detection platform
 - **[Writer AI Detector](https://writer.com/ai-content-detector/)** 🆓 - Free AI content detector
 - **[Coda One](https://www.codaone.ai/)** 🔄 - Free unlimited AI detector, no signup; free daily uses on the writing tools
-- **[Fileverity](https://fileverity.com/)** 🔄 - Detects AI-written text in 7 languages, AI images and cloned voices; checks documents for forgery
+- **[Fileverity](https://fileverity.com/)** 🔄 - Detects AI-written text, AI images and cloned voices; checks documents for forgery
 
 #### 📊 Advanced Analysis
 - **[Turnitin](https://turnitin.com)** 💰 - Academic integrity solutions
@@ -1100,7 +1101,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
 - **[Knovum](https://github.com/madebyzan/knovum)** 🆓 - Local-first knowledge base with on-device transcription, OCR and answers cited to the source
-- **[OfferWoo](https://offerwoo.com/en/)** 🔄 - Native macOS 15+ Apple Silicon real-time AI interview assistant grounded in your resume & JD
+- **[OfferWoo](https://offerwoo.com/en/)** 🔄 - Native macOS real-time AI interview assistant grounded in your resume and job description
 - **[Nuttle](https://nuttle.dev/en/)** 🔄 - Local library of posts, chats and videos you view, with AI tasks, briefs and an MCP server
 
 #### 📧 Communication
