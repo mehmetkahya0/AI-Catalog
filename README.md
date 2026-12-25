@@ -995,6 +995,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Copyleaks](https://copyleaks.com)** 🔄 - AI content detection platform
 - **[Writer AI Detector](https://writer.com/ai-content-detector/)** 🆓 - Free AI content detector
 - **[Coda One](https://www.codaone.ai/)** 🔄 - Free unlimited AI detector, no signup; free daily uses on the writing tools
+- **[Fileverity](https://fileverity.com/)** 🔄 - Detects AI-written text in 7 languages, AI images and cloned voices; checks documents for forgery
 
 #### 📊 Advanced Analysis
 - **[Turnitin](https://turnitin.com)** 💰 - Academic integrity solutions
