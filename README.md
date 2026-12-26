@@ -552,6 +552,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
 - **[Firecrawl](https://firecrawl.dev)** 🔄 - Web search, scraping and crawling API with an MCP server that turns sites into LLM-ready data
 - **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding agents like Claude Code, Codex and Cursor
+- **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
 
 ## Low Code - no code Tools
 - Magicform
