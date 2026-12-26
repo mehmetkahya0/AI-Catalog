@@ -938,6 +938,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AppuBot](https://github.com/sarthakguptadev/AppuBot)** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
 - **[TulipFarm](https://github.com/TulipFarm/tulipfarm)** 🆕🆓 - Open-source workspace where AI agents run business records, workflows and approvals
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** 🆕🆓 - Open-source MCP rooms where Claude Code, Codex, Cursor and Gemini coordinate tasks and vote
+- **[OmegaStar](https://github.com/itsfutsy/OmegaStar)** 🔄 - Desktop app to build AI agents by teaching them in chat. Needs Claude Code, can also use Codex
 
 #### 🛠️ Agent Frameworks
 - **[LangGraph](https://langchain.com)** 🆕🆓 - Stateful agent workflows
