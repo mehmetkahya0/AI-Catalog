@@ -844,6 +844,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - MagicSlides
 - ChatBA
 - Gamma.app
+- **[XLSlides](https://xlslides.com/think-cell-for-claude)** 🔄 - Builds real think-cell charts in PowerPoint from a prompt, using your own think-cell
 
 ## Website Builder
 - Wix
