@@ -560,6 +560,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex and Cursor share over MCP
 - **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
 - **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Open-source MCP server comparing live LLM API token pricing, plans and service status
+- **[DropRouter](https://droprouter.com)** 💰 - Prepaid model API with automatic routing, in-house supplier tests and agent command checks
 
 ## Low Code - no code Tools
 - Magicform
