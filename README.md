@@ -398,6 +398,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Neural Newsletters](https://neuralnewsletters.com)** 🔄 - Newsletter generation
 - **[AltoRank](https://altorank.co)** 🔄 - Open-source SEO content software: keyword research and sourced article drafts
 - **[The SEO Agent](https://www.theseoagent.ai)** 💰 - Finds keywords, writes fact-checked articles and publishes to WordPress, Webflow and Shopify
+- **[AI SEO, llms.txt & GEO Auditor](https://github.com/xiaomo945/ai-seo-llms-txt-geo-auditor)** 🆓 - MIT IDE extension and GitHub Action (@v1) auditing /llms.txt, JSON-LD @graph, and AI crawler robots.txt readiness
 
 #### 🔧 Development & Technical Writing  
 - **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)** 🆓 - Local text generation interface
