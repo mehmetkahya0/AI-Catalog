@@ -1004,6 +1004,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Writer AI Detector](https://writer.com/ai-content-detector/)** 🆓 - Free AI content detector
 - **[Coda One](https://www.codaone.ai/)** 🔄 - Free unlimited AI detector, no signup; free daily uses on the writing tools
 - **[Fileverity](https://fileverity.com/)** 🔄 - Detects AI-written text, AI images and cloned voices; checks documents for forgery
+- **[SocialMedia GPTHalf](https://github.com/yuzhang-zhong/socialmedia-gpthalf)** 🆓 - Open-source CLI and agent skill that checks social posts for AI origin without one fake % score
 
 #### 📊 Advanced Analysis
 - **[Turnitin](https://turnitin.com)** 💰 - Academic integrity solutions
