@@ -823,6 +823,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AIVA](https://aiva.ai)** 🔄 - AI music composition
 - **[Make Me Rap](https://makemerap.com)** 🔄 - Turns portraits and lyrics into lip-synced AI rap videos in the browser
 - **[TinyMusic](https://tinymusic.ai)** 🔄 - AI song generator from text or lyrics with vocals, plus chiptune, sound effects and a vocal remover
+- **[VocalMe](https://vocalme.app)** 🔄 - AI Music Generator that turns a prompt or your lyrics into full songs with vocals
 
 #### 🎧 Focus & Ambient
 - **[Brain.fm](https://brain.fm)** 🔄 - Focus-enhancing music
