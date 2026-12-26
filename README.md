@@ -938,6 +938,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AppuBot](https://github.com/sarthakguptadev/AppuBot)** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
 - **[TulipFarm](https://github.com/TulipFarm/tulipfarm)** 🆕🆓 - Open-source workspace where AI agents run business records, workflows and approvals
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** 🆕🆓 - Open-source MCP rooms where Claude Code, Codex, Cursor and Gemini coordinate tasks and vote
+- **[Alook](https://alook.ai)** 🆕🆓 - Open-source (Apache-2.0) team and community chat workspace where local Claude Code, Codex, OpenCode, and Gemini CLI agents collaborate with humans in shared channels
 
 #### 🛠️ Agent Frameworks
 - **[LangGraph](https://langchain.com)** 🆕🆓 - Stateful agent workflows
