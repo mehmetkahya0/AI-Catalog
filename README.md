@@ -471,6 +471,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tabnine](https://tabnine.com)** 🔄 - AI assistant for software developers
 - **[Amazon Q Developer](https://aws.amazon.com/q/developer/)** 🆕🔄 - AWS coding companion
 - **[Imagera Code](https://imagera.ai/code)** 💰 - Terminal AI coding agent with Claude, GPT, Gemini and hundreds more models on one plan
+- **[Crawler](https://gitlab.com/YKupriyanov/Crawler)** 🆕🆓 - Code recon for AI agents over MCP: folder maps, methods with call sites, exact lines
 - **[Trodden](https://github.com/pzzaworks/trodden)** 🆓 - CLI that finds files coding agents looked for in vain and writes signs to the real ones
 - **[Byheart](https://github.com/pzzaworks/byheart)** 🆓 - CLI that checks imports a coding agent wrote from memory against installed packages
 - **[Unsaid](https://github.com/pzzaworks/unsaid)** 🆓 - CLI that gives one prompt to several coding agents and lists what it left open
