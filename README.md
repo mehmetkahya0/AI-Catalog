@@ -504,6 +504,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[BetterToken](https://bettertoken.ai)** 💰 - LLM API gateway: one key for Claude, GPT, DeepSeek, Qwen, Kimi and GLM
 - **[Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** 🆓 - Local Rust CLI that compresses LLM prompts and context to save tokens
 - **[Kunavo](https://kunavo.com)** 💰 - Prepaid AI model API gateway with per-key usage costs and CSV exports
+- **[QCode](https://qcode.cc)** 💰 - Independent API service for Claude Code, Codex CLI and Gemini CLI with one key
 - **[Scalekit](https://scalekit.com)** 🔄 - AI agent integration platform: 600+ connectors, 35,000+ tools, per-user OAuth
 - **[Model Salt](https://modelsalt.com)** 🆓 - MCP server that gives a model outside random choices so one prompt gives varied answers
 - **[Keenable](https://keenable.ai)** 🔄 - Web search and page-fetch API and MCP server for AI agents, with a keyless free tier
