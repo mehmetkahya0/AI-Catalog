@@ -318,7 +318,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Quino](https://quino.ai)** 🔄 - Academic paper summarizer
 - **[PDF Summarizer](https://bestlatestapps.com/ai/pdf-summarizer/)** 🆓 - Summarizes PDFs in the browser, with an optional on-device AI model; no upload
 - **[PdfWord](https://pdfwordtools.pages.dev)** 🆓 - Browser PDF toolkit with AI summarize and extract (Gemini); most tools run client-side
-- **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel, 
+- **[PictureToText](https://picturetotext.app/)** 🆓 - Browser OCR turning photos and PDFs into editable Word or Excel, with tables and math
 - **[NeuLume OCR](https://ocr.neulume.ai/en/)** 🔄 - Video hard-subtitle OCR (SRT/VTT) and batch screenshot OCR to XLSX/JSONL
 - **[Cue Office](https://cueoffice.ai/)** 🔄 - Native Word, Excel, PowerPoint and PDF suite for Windows and macOS with AI workflows
 - **[PDF AI Digest](https://sophoninc.com/pdf-ai)** 🔄 - iOS and Android app turning PDFs and papers into AI podcasts, notes and visual digests
