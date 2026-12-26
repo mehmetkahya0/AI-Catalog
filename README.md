@@ -586,6 +586,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[ElevenLabs](https://elevenlabs.io)** 🔄 - Advanced AI voice synthesis
 - **[Murf](https://murf.ai)** 🔄 - AI voice generator for content
 - **[Speechify](https://speechify.com)** 🔄 - Text-to-speech with natural voices
+- **[Panawe](https://panawe.com)** 🔄 - Dictation in any app, meeting notes without a bot, and file transcription with speakers
 - **[Resemble AI](https://resemble.ai)** 💰 - Custom voice cloning
 - **[Voiceshard](https://voiceshard.com)** 🔄 - Free AI text to speech: create and listen with no signup, sign in free to download
 - **[Plainsay](https://plainsay.app)** 🔄 - Native macOS menu bar dictation using local WhisperKit and Parakeet models
