@@ -1094,6 +1094,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Reddit marketing platform and REST API with free AI brand diagnostics and subreddit rule checks
 - **[Seonix](https://seonix.ai)** 🔄 - Plans, writes and publishes SEO articles and checks if AI chatbots name your brand
 - **[Grades.com](https://www.grades.com)** 💰 - Reviews from Google, Facebook, BBB and more in one inbox, with AI reply drafts and an MCP server
+- **[Warmr](https://warmr.pt-pro.ch/en/)** 🔄 - Swiss post scheduler with AI captions; plan Instagram, TikTok, LinkedIn, YouTube from Claude
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
