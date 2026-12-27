@@ -552,6 +552,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
 - **[Firecrawl](https://firecrawl.dev)** 🔄 - Web search, scraping and crawling API with an MCP server that turns sites into LLM-ready data
 - **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding agents like Claude Code, Codex and Cursor
+- **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Zero-auth read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token pricing (>272K context cliffs, Anthropic prompt-cache breakevens), subscription plans, 15-min service status, and 28 error diagnostics
 
 ## Low Code - no code Tools
 - Magicform
