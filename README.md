@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 25, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 27, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 25, 2026
+- **Last Updated**: December 27, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -154,7 +154,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Stable Diffusion 3.5](https://stability.ai)** 🆕🆓 - Latest open-source foundation model
 - **[Stable Diffusion XL](https://stability.ai)** 🆓 - High-resolution generation
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** 🆕🆓 - Node-based workflow interface
-- **[Jopa](https://github.com/Vovala14/Jopa)** 🆕🆓 - Form-style front end for your own ComfyUI image and video workflows
+- **[Jopa](https://github.com/Vovala14/Jopa)** 🆓 - Form-style front end for your own ComfyUI image and video workflows
 - **[Forge UI](https://github.com/lllyasviel/stable-diffusion-webui-forge)** 🆕🆓 - Optimized web UI fork
 - **[Fooocus](https://github.com/lllyasviel/Fooocus)** 🆓 - Simplified Stable Diffusion experience
 - **[Craiyon](https://www.craiyon.com)** 🆓 - Free and easy-to-use generator
@@ -401,7 +401,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Neural Newsletters](https://neuralnewsletters.com)** 🔄 - Newsletter generation
 - **[AltoRank](https://altorank.co)** 🔄 - Open-source SEO content software: keyword research and sourced article drafts
 - **[The SEO Agent](https://www.theseoagent.ai)** 💰 - Finds keywords, writes fact-checked articles and publishes to WordPress, Webflow and Shopify
-- **[AI SEO, llms.txt & GEO Auditor](https://github.com/xiaomo945/ai-seo-llms-txt-geo-auditor)** 🆓 - MIT IDE extension and GitHub Action (@v1) auditing /llms.txt, JSON-LD @graph, and AI crawler robots.txt readiness
+- **[AI SEO Auditor](https://github.com/xiaomo945/ai-seo-llms-txt-geo-auditor)** 🆓 - IDE extension and GitHub Action auditing llms.txt, JSON-LD and AI crawler robots.txt
 
 #### 🔧 Development & Technical Writing  
 - **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)** 🆓 - Local text generation interface
@@ -475,7 +475,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Tabnine](https://tabnine.com)** 🔄 - AI assistant for software developers
 - **[Amazon Q Developer](https://aws.amazon.com/q/developer/)** 🆕🔄 - AWS coding companion
 - **[Imagera Code](https://imagera.ai/code)** 💰 - Terminal AI coding agent with Claude, GPT, Gemini and hundreds more models on one plan
-- **[Crawler](https://gitlab.com/YKupriyanov/Crawler)** 🆕🆓 - Code recon for AI agents over MCP: folder maps, methods with call sites, exact lines
+- **[Crawler](https://gitlab.com/YKupriyanov/Crawler)** 🆓 - Code recon for AI agents over MCP: folder maps, methods with call sites, exact lines
 - **[Trodden](https://github.com/pzzaworks/trodden)** 🆓 - CLI that finds files coding agents looked for in vain and writes signs to the real ones
 - **[Byheart](https://github.com/pzzaworks/byheart)** 🆓 - CLI that checks imports a coding agent wrote from memory against installed packages
 - **[Unsaid](https://github.com/pzzaworks/unsaid)** 🆓 - CLI that gives one prompt to several coding agents and lists what it left open
@@ -557,9 +557,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed)** 🔄 - India jobs from Naukri, Instahyre, Internshala and Apna as an MCP server for AI agents
 - **[Firecrawl](https://firecrawl.dev)** 🔄 - Web search, scraping and crawling API with an MCP server that turns sites into LLM-ready data
 - **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding agents like Claude Code, Codex and Cursor
-- **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex, Cursor and other AI tools share over MCP
+- **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex and Cursor share over MCP
 - **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
-- **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Zero-auth read-only open-source MCP server (MIT / CC BY 4.0) comparing live LLM API token pricing (>272K context cliffs, Anthropic prompt-cache breakevens), subscription plans, 15-min service status, and 28 error diagnostics
+- **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Open-source MCP server comparing live LLM API token pricing, plans and service status
 
 ## Low Code - no code Tools
 - Magicform
@@ -949,8 +949,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AppuBot](https://github.com/sarthakguptadev/AppuBot)** 🆕🔄 - Open-source team of AI bots that hand tasks to each other and work in your real apps and files
 - **[TulipFarm](https://github.com/TulipFarm/tulipfarm)** 🆕🆓 - Open-source workspace where AI agents run business records, workflows and approvals
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** 🆕🆓 - Open-source MCP rooms where Claude Code, Codex, Cursor and Gemini coordinate tasks and vote
-- **[Alook](https://alook.ai)** 🆕🆓 - Open-source (Apache-2.0) team and community chat workspace where local Claude Code, Codex, OpenCode, and Gemini CLI agents collaborate with humans in shared channels
-- **[OmegaStar](https://github.com/itsfutsy/OmegaStar)** 🔄 - Desktop app to build AI agents by teaching them in chat. Needs Claude Code, can also use Codex
+- **[Alook](https://alook.ai)** 🆓 - Open-source chat workspace where local Claude Code, Codex and Gemini CLI agents work with humans
+- **[OmegaStar](https://github.com/itsfutsy/OmegaStar)** 🔄 - Desktop app to build AI agents by teaching them in chat; needs Claude Code or Codex
 
 #### 🛠️ Agent Frameworks
 - **[LangGraph](https://langchain.com)** 🆕🆓 - Stateful agent workflows
@@ -979,7 +979,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Hang a Masterpiece](https://hangamasterpiece.com/your-room)** 🆕🔄 - Upload a room photo; AI suggests public-domain paintings, sizes and frames, printed to order
 - **[SellVivid](https://sellvivid.com)** 🔄 - AI marketplace product photo sets from one image, with image requirement checks
 - **[PixGT](https://www.pixgt.cn)** 🔄 - AI e-commerce product scenes, virtual try-on, model swap, and showcase videos
-- **[PictureEnhancer](https://pictureenhancer.io/)** 🆕🔄 - Browser tool that unblurs, sharpens, colorizes and upscales photos to 4K
+- **[PictureEnhancer](https://pictureenhancer.io/)** 🔄 - Browser tool that unblurs, sharpens, colorizes and upscales photos to 4K
 
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
@@ -1097,7 +1097,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Hearl](https://hearl.org)** 🔄 - Collects posts about your product from X, Reddit and HN; AI triage, owners and due dates
 - **[SeedTopic](https://seedtopic.com/en/home)** 🔄 - Reddit marketing platform and REST API with free AI brand diagnostics and subreddit rule checks
 - **[Seonix](https://seonix.ai)** 🔄 - Plans, writes and publishes SEO articles and checks if AI chatbots name your brand
-- **[Grades.com](https://www.grades.com)** 💰 - Reviews from Google, Facebook, BBB and more in one inbox, with AI reply drafts and an MCP server
+- **[Grades.com](https://www.grades.com)** 💰 - Reviews from Google, Facebook and BBB in one inbox, with AI reply drafts and an MCP server
 - **[Warmr](https://warmr.pt-pro.ch/en/)** 🔄 - Swiss post scheduler with AI captions; plan Instagram, TikTok, LinkedIn, YouTube from Claude
 
 ## AI Productivity
