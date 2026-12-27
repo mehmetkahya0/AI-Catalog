@@ -647,6 +647,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance, Kling and Wan videos, with the price shown first
 - **[Everygen](https://everygen.ai)** 💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
 - **[AIVD](https://aivd.ai)** 💰 - Multi-model pay-per-clip AI video studio with Seedance, Veo, Kling and Wan, from $4.90
+- **[HaryAI](https://haryai.com/en)** 💰 - API and browser studio for Seedance, Kling, Wan and other video and image models
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
