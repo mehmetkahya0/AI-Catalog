@@ -557,6 +557,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Firecrawl](https://firecrawl.dev)** 🔄 - Web search, scraping and crawling API with an MCP server that turns sites into LLM-ready data
 - **[Memory Cloud](https://www.memcloud.app)** 🔄 - Shared cloud memory for coding agents like Claude Code, Codex and Cursor
 - **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex, Cursor and other AI tools share over MCP
+- **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
 
 ## Low Code - no code Tools
 - Magicform
