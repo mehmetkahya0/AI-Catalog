@@ -560,6 +560,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex and Cursor share over MCP
 - **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
 - **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Open-source MCP server comparing live LLM API token pricing, plans and service status
+- **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack (15 tools) for Polymarket, Solana & 59-chain DeFi
 
 ## Low Code - no code Tools
 - Magicform
