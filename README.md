@@ -174,6 +174,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Visual Maker AI](https://visualmakerai.com)** 🆕🔄 - Workspace for AI images, image-to-video and script-to-scene films
 - **[MakeImg](https://makeimg.ai)** 🔄 - AI photo generator: text prompt or reference photo to image with 11 models and free daily credits
 - **[TattooTryOn](https://tattootryon.app/)** 🔄 - Upload a photo of the spot, place a design and see it as a healed tattoo
+- **[Arui.AI](https://arui.ai/ai-image-generator)** 🔄 - Multi-model browser studio for AI images, video, audio, and 3D across 60+ models
 
 #### 🆕 Specialized Tools
 - **[Klarviz](https://klarviz.app)** 🔄 - AI home renovation visualizer: upload a room photo and get a before/after rendering
