@@ -431,6 +431,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Yaara](https://yaara.ai)** 🔄 - Long-form content writing
 
 #### 🛠️ Specialized Tools
+- **[Sofia](https://www.sofia-post.com/en)** 🔄 - Draft social captions from photos sent via WhatsApp and schedule posts
 - **[Tugan.ai](https://tugan.ai)** 🔄 - Email and social media content generator
 - **[CopyMonkey](https://copymonkey.ai)** 🔄 - Amazon listing optimization
 - **[Pencil](https://trypencil.com)** 🔄 - AI for performance marketing
