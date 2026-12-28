@@ -560,6 +560,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex and Cursor share over MCP
 - **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
 - **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Open-source MCP server comparing live LLM API token pricing, plans and service status
+- **[LLM Skill Factory](https://github.com/Mine-FNL/LLM-Skill-Factory-Tool)** 🆓 - Local Streamlit studio and CLI for authoring, validating and versioning SKILL.md files, with a base-versus-skill eval harness reporting a bootstrap 95% confidence interval
 
 ## Low Code - no code Tools
 - Magicform
