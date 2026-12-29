@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 27, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 29, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 27, 2026
+- **Last Updated**: December 29, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -174,7 +174,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Visual Maker AI](https://visualmakerai.com)** 🆕🔄 - Workspace for AI images, image-to-video and script-to-scene films
 - **[MakeImg](https://makeimg.ai)** 🔄 - AI photo generator: text prompt or reference photo to image with 11 models and free daily credits
 - **[TattooTryOn](https://tattootryon.app/)** 🔄 - Upload a photo of the spot, place a design and see it as a healed tattoo
-- **[Arui.AI](https://arui.ai/ai-image-generator)** 🔄 - Multi-model browser studio for AI images, video, audio, and 3D across 60+ models
+- **[Arui.AI](https://arui.ai/ai-image-generator)** 🔄 - Multi-model browser studio for AI images, video, audio and 3D across 60+ models
 
 #### 🆕 Specialized Tools
 - **[Klarviz](https://klarviz.app)** 🔄 - AI home renovation visualizer: upload a room photo and get a before/after rendering
@@ -469,8 +469,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PzzaCode](https://github.com/pzzaworks/pzza-code)** 🆓 - Desktop app running 29 coding agent CLIs in tmux-backed tiles, with worktree tasks and Best of N
 - **[Mel](https://openmel.dev)** 🆕🔄 - The agentic terminal: AI agents plan, write, test and ship code with your approval
 - **[Superagent](https://github.com/pungme/superagent-desktop)** 🆓 - Desktop app running Claude Code, Codex and Antigravity agents in parallel git worktrees
-- **[i247](https://github.com/maddevsio/i247)** 🆓 - MIT software factory harness in an ADE: decomposes goals, assigns agents, reviews, and delivers
-- **[CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)** 🆓 - Open-source (MIT) native Rust and Rune workspace for OpenCode V2 (zero Electron) with parallel multi-project sessions, recursive Missions, Git worktrees, and encrypted Android/iOS remote control
+- **[i247](https://github.com/maddevsio/i247)** 🆓 - MIT software factory harness that decomposes goals, assigns agents, reviews and delivers
+- **[CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)** 🆓 - Open-source Rust workspace for OpenCode V2 with parallel sessions, Git worktrees and mobile control
 
 #### 💻 Code Assistants
 - **[GitHub Copilot](https://github.com/features/copilot)** 💰 - AI pair programmer from GitHub
@@ -564,9 +564,9 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Superaligned](https://github.com/superaligned-to/superaligned)** 🔄 - Self-hosted memory that Claude Code, Codex and Cursor share over MCP
 - **[Barrion](https://barrion.io)** 🔄 - Agentic pentesting for web apps and APIs, on demand or on a schedule
 - **[SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)** 🆓 - Open-source MCP server comparing live LLM API token pricing, plans and service status
-- **[vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/)** 🆓 - Zero-auth remote MCP server with 15 official public-data tools (SEC, CISA KEV, OFAC, FDA, GovCon)
-- **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack (15 tools) for Polymarket, Solana & 59-chain DeFi
-- **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - MIT IDE extension and GitHub Action (@v1, SARIF 2.1.0) catching AI-hallucinated npm/PyPI packages, unpinned npx MCP servers, and hardcoded secrets locally
+- **[vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/)** 🆓 - Zero-auth remote MCP server with 15 public-data tools (SEC, CISA KEV, OFAC, FDA)
+- **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack for Polymarket, Solana and 59-chain DeFi
+- **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - IDE extension and GitHub Action catching AI-hallucinated packages and unpinned MCP servers
 
 ## Low Code - no code Tools
 - Magicform
@@ -609,7 +609,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Lector](https://lector.page)** 🔄 - Offline Android EPUB and PDF reader with 29 on-device AI voices across 11 languages
 - **[60db](https://60db.ai/)** 🔄 - Text to speech, speech to text and voice cloning API for voice agents
 - **[WaveOrbit](https://waveorbit.runlocaltools.com/)** 🔄 - On-device Whisper transcription of audio and video to TXT, SRT or VTT; no upload
-- **[DailyVox](https://getdailyvox.com/?utm_source=AI-Catalog&utm_medium=listing)** 🆓 - Voice journal for iPhone and Android that transcribes your entries on the phone, no account
+- **[DailyVox](https://getdailyvox.com/)** 🆓 - Voice journal for iPhone and Android that transcribes entries on the phone, no account
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
@@ -656,6 +656,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Kleo AI](https://kleooai.com)** 🆕🔄 - Chat-based studio for Seedance, Kling and Wan videos, with the price shown first
 - **[Everygen](https://everygen.ai)** 💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
 - **[AIVD](https://aivd.ai)** 💰 - Multi-model pay-per-clip AI video studio with Seedance, Veo, Kling and Wan, from $4.90
+- **[Lyric Video Generator](https://lyricvideogenerator.net/)** 🔄 - Drafts lyrics, adjusts word timing and previews songs in several video layouts
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
@@ -737,7 +738,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[objekto.io](https://objekto.io/en)** 🆕🔄 - Words, a photo or a sketch to a multi-part 3D-printable design, then printed and delivered
 - **[Modelfy 3D](https://modelfy.art/)** 🆕🔄 - Turns images or text into textured 3D meshes with GLB, OBJ, STL and USDZ exports
 - **[TrueDraft CAD](https://www.truedraftcad.com)** 🔄 - Open-source AI floor plan sketch to 2D CAD, 3D model, DXF, SVG and printable STL
-- **[itwalks](https://abdumutalipabay0.github.io/itwalks/)** 🆕🆓 - Agent skill that redesigns a 3D-printable robot dog and finds its walk in simulation
+- **[itwalks](https://abdumutalipabay0.github.io/itwalks/)** 🆓 - Agent skill that redesigns a 3D-printable robot dog and finds its walk in simulation
 
 ## Search Engines & Chatbot's
 > AI-powered search and conversational interfaces
@@ -992,6 +993,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SellVivid](https://sellvivid.com)** 🔄 - AI marketplace product photo sets from one image, with image requirement checks
 - **[PixGT](https://www.pixgt.cn)** 🔄 - AI e-commerce product scenes, virtual try-on, model swap, and showcase videos
 - **[PictureEnhancer](https://pictureenhancer.io/)** 🔄 - Browser tool that unblurs, sharpens, colorizes and upscales photos to 4K
+- **[AI Upscale GIF](https://aiupscalegif.com/)** 🔄 - Enlarges animated GIFs 2x on your device with an ONNX model and compares both versions
 
 ## Chrome AI Extensions
 - [ReaderGPT](https://chrome.google.com/webstore/detail/readergpt-chatgpt-based-w/ohgodjgnfedgikkgcjdkomkadbfedcjd)
@@ -1129,7 +1131,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[NeverApply](https://neverapply.co)** 🔄 - AI job-search agent: matches jobs, tailors resumes, and applies with your approval.
 - **[CookLLM](https://cookllm.com/en/jobs/match)** 💰 - AI job matcher: emails new AI jobs from 1,300+ companies, scored against your resume
 - **[Find Similar Jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs)** 🔄 - Claude skill that finds open jobs like one posting you love, checked on each employer's careers site
-- **[Frontrunner Jobs](https://jobsfrontrunner.com)** 🔄 - AI job search agent: matches open jobs to your resume and writes to the people hiring
+- **[Frontrunner Jobs](https://jobsfrontrunner.com)** 🔄 - AI job search agent that matches open jobs to your resume and writes to the people hiring
 - **[Telo](https://telo.ferryman.app/)** 🔄 - AI health coach: summarizes Apple Health data and answers questions on sleep and workouts
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
