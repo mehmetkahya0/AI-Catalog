@@ -748,6 +748,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[You.com](https://you.com)** 🔄 - AI search with sources
 - **[Phind](https://phind.com)** 🆓 - Developer-focused AI search
 - **[Andi](https://andisearch.com)** 🆓 - Conversational search engine
+- **[Collective AI Tools](https://collectiveai.tools)** 🆓 - Open-source index of AI tools and MCP servers with pricing and API details
 
 #### 💬 AI Chatbots
 - **[ChatGPT](https://chat.openai.com)** 🔄 - OpenAI's conversational AI
