@@ -1114,6 +1114,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[NeverApply](https://neverapply.co)** 🔄 - AI job-search agent: matches jobs, tailors resumes, and applies with your approval.
 - **[CookLLM](https://cookllm.com/en/jobs/match)** 💰 - AI job matcher: emails new AI jobs from 1,300+ companies, scored against your resume
 - **[Find Similar Jobs](https://github.com/johnisanerd/claude-skill-find-similar-jobs)** 🔄 - Claude skill that finds open jobs like one posting you love, checked on each employer's careers site
+- **[Frontrunner Jobs](https://jobsfrontrunner.com)** 🔄 - AI job search agent: matches open jobs to your resume and writes to the people hiring
 - **[Telo](https://telo.ferryman.app/)** 🔄 - AI health coach: summarizes Apple Health data and answers questions on sleep and workouts
 - **[Reclaim.ai](https://reclaim.ai)** 🔄 - AI calendar scheduling
 - **[Off Grid AI Pro](https://getoffgridai.co/pro/)** 💰 - On-device meeting notes, dictation, clipboard, vault and screen memory. Closed source
