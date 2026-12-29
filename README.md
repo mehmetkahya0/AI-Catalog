@@ -1051,6 +1051,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[DisconfirmAI](https://disconfirmai.com/en)** 🔄 - Investment research platform that surfaces evidence that could overturn your thesis
 - **[Fair Value Calculator](https://www.fairvalue-calculator.com/)** 🔄 - Fair value for 40,000+ stocks from 26 valuation models, AI chat and hosted MCP
 - **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** 🆕🆓 - Open-source multi-market quant stock screener, Walk-Forward evaluator & 14-tool MCP
+- **[SecBot](https://secbot.trade/agents)** 🔄 - Stock research with custom LLM analysis of SEC filings, plus an MCP server for AI assistants
 
 #### 🤖 Analytics Assistants
 - **[MonkeyLearn](https://monkeylearn.com)** 🔄 - No-code text analysis
