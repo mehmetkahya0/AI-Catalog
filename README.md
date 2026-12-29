@@ -470,6 +470,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Mel](https://openmel.dev)** 🆕🔄 - The agentic terminal: AI agents plan, write, test and ship code with your approval
 - **[Superagent](https://github.com/pungme/superagent-desktop)** 🆓 - Desktop app running Claude Code, Codex and Antigravity agents in parallel git worktrees
 - **[i247](https://github.com/maddevsio/i247)** 🆓 - MIT software factory harness in an ADE: decomposes goals, assigns agents, reviews, and delivers
+- **[CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad)** 🆓 - Open-source (MIT) native Rust and Rune workspace for OpenCode V2 (zero Electron) with parallel multi-project sessions, recursive Missions, Git worktrees, and encrypted Android/iOS remote control
 
 #### 💻 Code Assistants
 - **[GitHub Copilot](https://github.com/features/copilot)** 💰 - AI pair programmer from GitHub
