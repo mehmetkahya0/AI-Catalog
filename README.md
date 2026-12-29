@@ -468,6 +468,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PzzaCode](https://github.com/pzzaworks/pzza-code)** 🆓 - Desktop app running 29 coding agent CLIs in tmux-backed tiles, with worktree tasks and Best of N
 - **[Mel](https://openmel.dev)** 🆕🔄 - The agentic terminal: AI agents plan, write, test and ship code with your approval
 - **[Superagent](https://github.com/pungme/superagent-desktop)** 🆓 - Desktop app running Claude Code, Codex and Antigravity agents in parallel git worktrees
+- **[i247](https://github.com/maddevsio/i247)** 🆓 - MIT software factory harness in an ADE: decomposes goals, assigns agents, reviews, and delivers
 
 #### 💻 Code Assistants
 - **[GitHub Copilot](https://github.com/features/copilot)** 💰 - AI pair programmer from GitHub
