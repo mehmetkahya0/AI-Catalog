@@ -572,6 +572,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Gooey.AI
 - GPTagent
 - **[IdeaMade](https://ideamade.ai/)** 🔄 - Build web apps with AI, editable product blueprints, live previews, and version history.
+- **[Krut AI](https://krut.ai)** 🔄 - Builds full-stack web apps from a chat, with sign-in, a database and hosting
 - Tiledesl
 - softr Studio
 - Build AI
