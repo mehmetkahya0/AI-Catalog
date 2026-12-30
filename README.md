@@ -1116,6 +1116,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Grades.com](https://www.grades.com)** 💰 - Reviews from Google, Facebook and BBB in one inbox, with AI reply drafts and an MCP server
 - **[Warmr](https://warmr.pt-pro.ch/en/)** 🔄 - Swiss post scheduler with AI captions; plan Instagram, TikTok, LinkedIn, YouTube from Claude
 - **[Publora](https://publora.com)** 🔄 - Schedules posts to 10 networks from a calendar, a REST API or an MCP server for AI agents
+- **[Leadsets](https://www.leadsets.ai)** 🔄 - Unlimited B2B Contact Data for AI Agents, Starting from $29/mo, via API and remote MCP server
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
