@@ -314,6 +314,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Lansy Notetaker](https://lansy.ai/desk)** 🔄 - Records Mac and Windows calls without a bot, then reports decisions and tasks
 - **[getyoutubetranscript.com](https://getyoutubetranscript.com)** 🔄 - Free API and MCP server for YouTube transcripts, search and playlist data
 - **[ORANO](https://oranoai.com)** 🔄 - Turns saved Reels, TikToks and YouTube videos into summaries and step-by-step plans
+- **[Retenu](https://retenu.app/en/)** 🔄 - iPhone app: Reels, TikToks and Facebook videos become structured, searchable notes
 
 #### 📄 Document & PDF
 - **[Documind](https://documind.chat)** 🔄 - Chat with PDFs and documents
