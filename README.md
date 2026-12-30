@@ -1138,6 +1138,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Knovum](https://github.com/madebyzan/knovum)** 🆓 - Local-first knowledge base with on-device transcription, OCR and answers cited to the source
 - **[OfferWoo](https://offerwoo.com/en/)** 🔄 - Native macOS real-time AI interview assistant grounded in your resume and job description
 - **[Nuttle](https://nuttle.dev/en/)** 🔄 - Local library of posts, chats and videos you view, with AI tasks, briefs and an MCP server
+- **[Can](https://can.zeeland.studio/)** 🆓 - Local-first infinite canvas with an MCP server so AI agents build notes, mind maps, and flowcharts
 
 #### 📧 Communication
 - **[Superhuman](https://superhuman.com)** 💰 - AI-powered email client
