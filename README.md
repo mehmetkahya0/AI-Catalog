@@ -905,6 +905,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[soclever](https://soclever.io)** 🔄 - AI tutor that turns any topic into a short course with lessons, quizzes, comics and podcasts
 
 
+- **[StatementGrader](https://statementgrader.com/common-app-essay-grader/)** 🔄 - Scores Common App essays on six criteria and suggests a first edit with sentence-level feedback
 - **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
 - **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source AI tutor skill with source-grounded study plans and permission gates
