@@ -568,6 +568,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack for Polymarket, Solana and 59-chain DeFi
 - **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - IDE extension and GitHub Action catching AI-hallucinated packages and unpinned MCP servers
 
+- **[TokenFind](https://tokenfind.cn/)** 🆓 - Compare AI API free tiers and prices, links to official sites
+
 ## Low Code - no code Tools
 - Magicform
 - Durable
