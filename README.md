@@ -191,7 +191,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[PixBulk](https://pixbulk.com)** 🔄 - Specialized bulk product images for ecommerce catalogs and campaigns
 - **[PixVibe](https://pixvibe.ai)** 🔄 - Browser-based AI background removal and upscaling, plus compress, convert and crop
 - **[Skybox Lab](https://skybox.blockadelabs.com)** 🔄 - 360° skybox generation
-- **[Remove Bg](https://remove-bg.cc/amazon-white-background?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=mehmetkahya0-ai-catalog) 🔄 - Remove product photo backgrounds and center items on an adjustable white square canvas
+- **[Remove Bg](https://remove-bg.cc/)** 🔄 - Uses AI image segmentation to cut out products and save them as transparent PNGs
 - **[RestorePhoto](https://restorephoto.org/)** 🔄 - Restores facial clarity in old and blurry photos
 - **[UpRes](https://upres.ai)** 🆕🔄 - AI image and video upscaling to 4K/8K with 14 models, REST API, and CLI
 - **[FontVibe](https://fontvibe.ai)** 🔄 - Text effect and lettering designs for logos, posters and thumbnails
