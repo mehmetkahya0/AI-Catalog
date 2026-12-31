@@ -231,6 +231,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Gemini 4 Argon](https://gemini.google.com)** 🆕💰 - Google's frontier reasoning model (September 2026)
 - **[Gemini 3.8 Flash](https://gemini.google.com)** 🆕🔄 - Google's fast workhorse model for coding and agents (September 2026)
 - **[Grok 4.7](https://grok.com)** 🆕🔄 - xAI's frontier model for coding and agentic tasks (September 2026)
+- **[Arka 1.3 Max](https://arka.builditomi.com)** 🆕💰 - Reasoning and coding model with text, image and speech input, 262K context (December 2026)
 - **[Meta Muse Spark](https://meta.ai)** 🆕🆓 - Meta's multimodal assistant model (April 2026)
 - **[GPT-5](https://openai.com)** 💰 - OpenAI's previous-generation flagship (August 2025)
 - **[ChatGPT 4o](https://chat.openai.com)** 🔄 - OpenAI's flagship multimodal model
