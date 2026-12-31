@@ -377,6 +377,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 #### ✨ General Writing Assistants
 - **[ChatGPT](https://chat.openai.com)** 🔄 - Versatile AI writing assistant
 - **[Dearovo](https://www.dearovo.com/)** 🔄 - AI relationship message writer with context, tone, and length controls.
+- **[Rate My Essay](https://ratemyessay.org)** 🔄 - Essay grader for college application essays and personal statements, with score and feedback
 - **[Humanize-Text](https://github.com/lynote-ai/humanize-text)** 🆓 - Open-source multi-stage text rewriting toolkit
 - **[HumanPen](https://humanpen.net/)** 💰 - AI humanizer: rewrites AI-generated text to lower detector scores; translates documents
 - **[Notion AI](https://notion.so/ai)** 💰 - Integrated writing tools in Notion
