@@ -347,7 +347,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 > Tools to help create, optimize, and manage prompts for AI models
 
 #### 🎯 General Prompt Tools
-- **[DSH Explore](https://dshapp.ai/)** 🆓 - Try interactive projects and draft remix prompts in DeepSeek Harness with creator credits.
+- **[DSH Explore](https://dshapp.ai/)** 🆓 - Ask AI in DeepSeek Harness to build a game or app from an editable, credited remix prompt
 - **[PromptBase](https://promptbase.com)** 🔄 - Marketplace for buying and selling prompts
 - **[Public Prompts](https://publicprompts.art)** 🆓 - Free collection of prompts
 - **[PromptDrive.ai](https://promptdrive.ai)** 🔄 - Prompt management and optimization
