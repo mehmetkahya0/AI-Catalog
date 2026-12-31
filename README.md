@@ -963,6 +963,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[WAR ROOM](https://getwarroom.vercel.app)** 💰 - AI VP that routes CEO orders to AI departments; spending and publishing need CEO approval
 - **[fone.me](https://www.fone.me)** 🔄 - AI agent that answers your calls and messages, and phones people and businesses for you
 - **[Automatio](https://automatio.ai)** 🔄 - AI agent that uses a real browser, researches and runs code from one chat
+- **[ChronoVM](https://chronovm.com)** 🔄 - Bare-metal Linux microVM cloud & MCP server for parallel AI agent swarms with 2 ms live forks
 
 #### 🆓 Open Source Agents
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** 🆓 - Local-first desktop AI workforce coordinated by a Commander through one chat
