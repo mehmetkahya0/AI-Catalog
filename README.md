@@ -797,6 +797,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Magic Type AI
 - WatchNow AI
 - [Pixel Pet](https://letmethink.cc/app/pixel-pet/) - Turn a personality description into an ASCII pixel companion
+- **[OutfitRating](https://outfitrating.com)** 🔄 - Selfie color analysis that finds your color season out of 12, plus outfit ratings from 0 to 100
   
 ## Gaming
 - CAPTURELAB
