@@ -1064,6 +1064,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[DataGPT](https://datagpt.com)** 💰 - Conversational data analysis
 - **[Tableau Ask Data](https://tableau.com)** 💰 - Natural language data queries
 - **[Microsoft Copilot for Excel](https://microsoft.com)** 💰 - AI-powered spreadsheet analysis
+- **[Jobs API](https://github.com/thejobsapi/skills)** 🔄 - AI agent skills for job search and pay comparisons by currency and pay period
 - **[Equibles](https://equibles.com)** 🔄 - MCP server with cited US stock data from SEC filings for ChatGPT and Claude
 - **[DC Hub](https://dchub.cloud)** 🔄 - orchestration layer for data center and energy intelligence (MCP)
 - **[CorpusIQ](https://corpusiq.io)** 🔄 - MCP server that lets Claude, ChatGPT and Cursor answer from 40+ business tools like Stripe
