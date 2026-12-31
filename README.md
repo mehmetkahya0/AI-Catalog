@@ -42,7 +42,7 @@
 <div align="center">
   <strong>⭐ If you find this catalog helpful, please consider giving it a star! ⭐</strong>
   <br><br>
-  <i>Last updated: December 29, 2026 | Next goal: 500 stars 🎯</i>
+  <i>Last updated: December 31, 2026 | Next goal: 500 stars 🎯</i>
   <br><br>
   <i>🤖 Thanks to Claude Sonnet 4 for write .sh files! </i>
 </div>
@@ -109,7 +109,7 @@ Welcome to the most comprehensive AI tools catalog! This repository contains **5
 ### 📊 Quick Stats
 - **Total Tools**: 500+
 - **Categories**: 40+
-- **Last Updated**: December 29, 2026
+- **Last Updated**: December 31, 2026
 - **Contributors**: Open for PRs!
 - **Next Goal**: ⭐️ 500 stars
 
@@ -231,7 +231,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Gemini 4 Argon](https://gemini.google.com)** 🆕💰 - Google's frontier reasoning model (September 2026)
 - **[Gemini 3.8 Flash](https://gemini.google.com)** 🆕🔄 - Google's fast workhorse model for coding and agents (September 2026)
 - **[Grok 4.7](https://grok.com)** 🆕🔄 - xAI's frontier model for coding and agentic tasks (September 2026)
-- **[Arka 1.3 Max](https://arka.builditomi.com)** 🆕💰 - Reasoning and coding model with text, image and speech input, 262K context (December 2026)
+- **[Arka 1.3 Max](https://arka.builditomi.com)** 💰 - Reasoning and coding model with text, image and speech input and 262K context
 - **[Meta Muse Spark](https://meta.ai)** 🆕🆓 - Meta's multimodal assistant model (April 2026)
 - **[GPT-5](https://openai.com)** 💰 - OpenAI's previous-generation flagship (August 2025)
 - **[ChatGPT 4o](https://chat.openai.com)** 🔄 - OpenAI's flagship multimodal model
@@ -572,8 +572,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/)** 🆓 - Zero-auth remote MCP server with 15 public-data tools (SEC, CISA KEV, OFAC, FDA)
 - **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack for Polymarket, Solana and 59-chain DeFi
 - **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - IDE extension and GitHub Action catching AI-hallucinated packages and unpinned MCP servers
-- **[Cublet](https://cublet.cc)** 🆓 - Open-source macOS disk cleaner and standalone Rust MCP server for AI coding agents
-- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** 🔄 - Measure a model response and inspect the provenance of each available signal.
+- **[Cublet](https://cublet.cc)** 🆓 - Open-source macOS disk cleaner with a standalone Rust MCP server for AI coding agents
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** 🔄 - MCP server that measures a model response and shows the provenance of each signal
 
 ## Low Code - no code Tools
 - Magicform
@@ -666,6 +666,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Everygen](https://everygen.ai)** 💰 - AI video and images with Seedance, Kling and Nano Banana; MCP for Claude and ChatGPT
 - **[AIVD](https://aivd.ai)** 💰 - Multi-model pay-per-clip AI video studio with Seedance, Veo, Kling and Wan, from $4.90
 - **[Lyric Video Generator](https://lyricvideogenerator.net/)** 🔄 - Drafts lyrics, adjusts word timing and previews songs in several video layouts
+- **[LobbyClip](https://www.lobbyclip.com/)** 💰 - Creates short duo clips from two photos of friends, couples or pets
 
 #### 🎬 Content Creation
 - **[Synthesia](https://synthesia.io)** 💰 - AI avatar video generation
@@ -854,7 +855,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AIVA](https://aiva.ai)** 🔄 - AI music composition
 - **[Make Me Rap](https://makemerap.com)** 🔄 - Turns portraits and lyrics into lip-synced AI rap videos in the browser
 - **[TinyMusic](https://tinymusic.ai)** 🔄 - AI song generator from text or lyrics with vocals, plus chiptune, sound effects and a vocal remover
-- **[Trymusic AI](https://trymusic.ai)** 🔄 - Turns text or lyrics into songs; supports covers, song extension, and stem splitting
+- **[Trymusic AI](https://trymusic.ai)** 🔄 - Turns text or lyrics into songs; supports covers, song extension and stem splitting
 - **[VocalMe](https://vocalme.app)** 🔄 - AI Music Generator that turns a prompt or your lyrics into full songs with vocals
 
 #### 🎧 Focus & Ambient
@@ -917,7 +918,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[soclever](https://soclever.io)** 🔄 - AI tutor that turns any topic into a short course with lessons, quizzes, comics and podcasts
 
 
-- **[StatementGrader](https://statementgrader.com/common-app-essay-grader/)** 🔄 - Scores Common App essays on six criteria and suggests a first edit with sentence-level feedback
+- **[StatementGrader](https://statementgrader.com/common-app-essay-grader/)** 🔄 - Scores Common App essays on six criteria with sentence-level feedback and a first edit
 - **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** 🆓 - Open-source animated whiteboard lesson replay and model benchmarks; bring your own API keys
 - **[Unive AI](https://unive.ai)** 💰 - AI admissions tutor for US college applicants: application review, essay grading, admission chances
 - **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** 🆓 - Open-source AI tutor skill with source-grounded study plans and permission gates
@@ -1131,7 +1132,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Grades.com](https://www.grades.com)** 💰 - Reviews from Google, Facebook and BBB in one inbox, with AI reply drafts and an MCP server
 - **[Warmr](https://warmr.pt-pro.ch/en/)** 🔄 - Swiss post scheduler with AI captions; plan Instagram, TikTok, LinkedIn, YouTube from Claude
 - **[Publora](https://publora.com)** 🔄 - Schedules posts to 10 networks from a calendar, a REST API or an MCP server for AI agents
-- **[Leadsets](https://www.leadsets.ai)** 🔄 - Unlimited B2B Contact Data for AI Agents, Starting from $29/mo, via API and remote MCP server
+- **[Leadsets](https://www.leadsets.ai)** 🔄 - B2B contact data for AI agents via API and a remote MCP server, from $29/mo
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
@@ -1154,7 +1155,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Knovum](https://github.com/madebyzan/knovum)** 🆓 - Local-first knowledge base with on-device transcription, OCR and answers cited to the source
 - **[OfferWoo](https://offerwoo.com/en/)** 🔄 - Native macOS real-time AI interview assistant grounded in your resume and job description
 - **[Nuttle](https://nuttle.dev/en/)** 🔄 - Local library of posts, chats and videos you view, with AI tasks, briefs and an MCP server
-- **[Can](https://can.zeeland.studio/)** 🆓 - Local-first infinite canvas with an MCP server so AI agents build notes, mind maps, and flowcharts
+- **[Can](https://can.zeeland.studio/)** 🆓 - Local-first infinite canvas with an MCP server so AI agents build notes, mind maps and flowcharts
 
 #### 📧 Communication
 - **[Superhuman](https://superhuman.com)** 💰 - AI-powered email client
