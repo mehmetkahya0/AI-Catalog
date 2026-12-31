@@ -570,6 +570,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack for Polymarket, Solana and 59-chain DeFi
 - **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - IDE extension and GitHub Action catching AI-hallucinated packages and unpinned MCP servers
 - **[Cublet](https://cublet.cc)** 🆓 - Open-source macOS disk cleaner and standalone Rust MCP server for AI coding agents
+- **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** 🔄 - Measure a model response and inspect the provenance of each available signal.
 
 ## Low Code - no code Tools
 - Magicform
