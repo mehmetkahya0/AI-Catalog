@@ -952,6 +952,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Offhand MCP](https://offhandapp.com/mcp)** 🆓 - Free remote MCP server that lets Muse, ChatGPT, Gemini and other AI agents work together
 - **[WAR ROOM](https://getwarroom.vercel.app)** 💰 - AI VP that routes CEO orders to AI departments; spending and publishing need CEO approval
 - **[fone.me](https://www.fone.me)** 🔄 - AI agent that answers your calls and messages, and phones people and businesses for you
+- **[Automatio](https://automatio.ai)** 🔄 - AI agent that uses a real browser, researches and runs code from one chat
 
 #### 🆓 Open Source Agents
 - **[Orkas](https://github.com/Orkas-AI/Orkas)** 🆓 - Local-first desktop AI workforce coordinated by a Commander through one chat
