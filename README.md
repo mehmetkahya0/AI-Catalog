@@ -590,6 +590,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - DeepOpinion
 - Floom
 
+- **[WareRushAI](https://warerushai.com/solutions/allegro-kaufland-amazon-sync)** 🔄 - AI-powered omnichannel e-commerce & warehouse automation syncing listings, stock, and orders across Allegro, Kaufland, Amazon, and 165+ channels in 18 languages.
+
 ## Audio Editing
 > AI-powered audio processing, generation, and enhancement tools
 
