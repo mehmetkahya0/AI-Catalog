@@ -1056,6 +1056,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Fair Value Calculator](https://www.fairvalue-calculator.com/)** 🔄 - Fair value for 40,000+ stocks from 26 valuation models, AI chat and hosted MCP
 - **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** 🆕🆓 - Open-source multi-market quant stock screener, Walk-Forward evaluator & 14-tool MCP
 - **[SecBot](https://secbot.trade/agents)** 🔄 - Stock research with custom LLM analysis of SEC filings, plus an MCP server for AI assistants
+- **[AI K-Stock Data](https://aikstockdata.com)** 🆓 - Free Korean stock data MCP: T+1 closing prices, DART filings, earnings, PER/PBR
 
 #### 🤖 Analytics Assistants
 - **[MonkeyLearn](https://monkeylearn.com)** 🔄 - No-code text analysis
