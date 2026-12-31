@@ -567,6 +567,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/)** 🆓 - Zero-auth remote MCP server with 15 public-data tools (SEC, CISA KEV, OFAC, FDA)
 - **[defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools)** 🆓 - Zero-dependency TypeScript AI-agent toolpack for Polymarket, Solana and 59-chain DeFi
 - **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - IDE extension and GitHub Action catching AI-hallucinated packages and unpinned MCP servers
+- **[SuperToken](https://supertoken.id)** 💰 - Prepaid OpenAI- and Anthropic-compatible API with one key for 20 models
 
 ## Low Code - no code Tools
 - Magicform
