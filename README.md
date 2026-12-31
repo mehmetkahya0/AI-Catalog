@@ -613,6 +613,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[60db](https://60db.ai/)** 🔄 - Text to speech, speech to text and voice cloning API for voice agents
 - **[WaveOrbit](https://waveorbit.runlocaltools.com/)** 🔄 - On-device Whisper transcription of audio and video to TXT, SRT or VTT; no upload
 - **[DailyVox](https://getdailyvox.com/)** 🆓 - Voice journal for iPhone and Android that transcribes entries on the phone, no account
+- **[Vibe Typer](https://vibetyper.com)** 🔄 - Types what you say into any app on Mac, Windows, Linux, iPhone and Android
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
