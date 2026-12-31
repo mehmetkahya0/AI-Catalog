@@ -698,6 +698,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[APIXO AI](https://apixo.ai)** 💰 - Generate videos from text or images in a web playground or through an API
 - **[VideoTranslator AI](https://videotranslatorai.com)** 🔄 - AI video translator and dubbing in 18 languages with voice cloning and subtitles
 - **[VideoTranslator.org](https://videotranslator.org)** 🔄 - Pay-as-you-go AI video subtitle translator and voice dubber for videos up to 2 hours
+- **[AI Dubbing Tool](https://aidubbingtool.com)** 🔄 - Translates and dubs videos into 18 languages, keeps the music; short videos free
 - **[Santa Says](https://personalizedsantavideo.io/)** 🆕💰 - AI Santa video that says a child's name, from a script parents edit first
 - **[SpokesX](https://www.spokesx.com)** 💰 - AI spokesperson video workspace with reusable AI actors, brand assets, and review workflow
 - **[Magic Hour](https://magichour.ai)** 🔄 - Browser-based AI video, image, and audio studio for image-to-video, lip sync, and video API
