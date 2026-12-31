@@ -643,6 +643,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AxiomStory](https://axiomstory.com/)** 🔄 - AI video studio: script or story chapter to short video, same characters in every shot
 - **[Looptake](https://looptake.com)** 🔄 - Open-source AI video studio for clips, ads, music videos and series
 - **[MakeAIVideo](https://makeaivideo.ai)** 🔄 - Browser-based AI video generator for short marketing and social media videos
+- **[FastFaceSwap](https://fastfaceswap.live/)** 💰 - Live webcam face swap, anime restyle and outfit try-on on cloud GPUs, with virtual camera
 #### 🔥 Professional Video Tools
 - **[Gemini Omni](https://gemini.google.com)** 🆕🔄 - Google's any-to-any model, starting with video generation (2026)
 - **[Seedance 2.5](https://seed.bytedance.com)** 🆕🔄 - ByteDance's model for 30-second multi-reference videos (July 2026)
