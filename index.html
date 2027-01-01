@@ -743,6 +743,7 @@ footer{padding:96px 0 40px;overflow:hidden}
         isNew: tags.includes('🆕'), hot: tags.includes('🔥'),
       };
       t.id = (url || name).toLowerCase();
+      t.nameWords = nameWords(name);
       t.hay = (name + ' ' + t.desc + ' ' + category + ' ' + sub + ' ' + url).toLowerCase();
       tools.push(t);
     }
@@ -800,13 +801,24 @@ footer{padding:96px 0 40px;overflow:hidden}
   }
 
   /* ---------- catalog render ---------- */
+  // Accept slug-style names without changing literal URL or description searches.
+  function nameWords(value) {
+    return value.toLowerCase().replace(/[\s_-]+/g, ' ').trim();
+  }
+  function toolMatcher(q) {
+    const words = nameWords(q);
+    const phrase = words.includes(' ');
+    return t => t.hay.includes(q) || (phrase && t.nameWords.includes(words));
+  }
+
   function filtered() {
     const q = state.q.trim().toLowerCase();
+    const matches = toolMatcher(q);
     const savedOnly = state.f.has('saved');
     const price = [...state.f].filter(f => f !== 'saved');
     let list = data.tools.filter(t =>
       (state.cat === 'all' || t.category === state.cat) &&
-      (!q || t.hay.includes(q)) &&
+      matches(t) &&
       (!price.length || price.some(f => (f === 'new' ? t.isNew : t[f]))) &&
       (!savedOnly || saved.has(t.id)));
     if (savedOnly || (q && state.cat === 'all')) list = uniq(list);
@@ -1000,7 +1012,7 @@ footer{padding:96px 0 40px;overflow:hidden}
       items.push({ lead: `<span class="lead">${ic('theme')}</span>`, label: 'Toggle theme', sub: 'Switch light and dark', run: () => toggleTheme() });
     } else {
       const cats = data.cats.filter(c => c.name.toLowerCase().includes(q)).slice(0, 3);
-      const all = uniq(data.tools.filter(t => t.hay.includes(q)));
+      const all = uniq(data.tools.filter(toolMatcher(q)));
       const tools = [...all].sort((a, b) => rank(a, q) - rank(b, q)).slice(0, 8);
       if (cats.length) { items.push({ head: 'Categories' }); cats.forEach(c => items.push(catItem(c))); }
       if (tools.length) {
