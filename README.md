@@ -1160,6 +1160,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Nuttle](https://nuttle.dev/en/)** 🔄 - Local library of posts, chats and videos you view, with AI tasks, briefs and an MCP server
 - **[Can](https://can.zeeland.studio/)** 🆓 - Local-first infinite canvas with an MCP server so AI agents build notes, mind maps and flowcharts
 - **[GiftBack](https://joingiftback.com/ai)** 🆓 - AI gift finder and zero-auth Streamable HTTP MCP server for registries, wishlists, and exchanges
+
 #### 📧 Communication
 - **[Superhuman](https://superhuman.com)** 💰 - AI-powered email client
 - **[Grammarly](https://grammarly.com)** 🔄 - AI writing assistant
