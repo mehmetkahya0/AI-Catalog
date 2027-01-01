@@ -576,6 +576,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Cublet](https://cublet.cc)** 🆓 - Open-source macOS disk cleaner with a standalone Rust MCP server for AI coding agents
 - **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** 🔄 - MCP server that measures a model response and shows the provenance of each signal
 
+- **[TokenFind](https://tokenfind.cn/)** 🆓 - Compare AI API free tiers and prices, links to official sites
+
 ## Low Code - no code Tools
 - Magicform
 - Durable
