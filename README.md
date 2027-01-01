@@ -341,6 +341,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Zoom IQ](https://support.zoom.us/hc/en-us/articles/5233815128461-Getting-started-with-Zoom-IQ-for-Sales)** 💰 - Zoom's AI assistant
 - **[One AI](https://www.oneai.com)** 🔄 - Business text analysis
 - **[Cue by Sophon](https://heycue.io/)** 🔄 - Local-first AI meeting notes, transcription and dictation for macOS and Windows with on-device Gemma
+- **[TingTing Notes](https://www.tingtingnotes.com/)** 💰 - Turns meeting recordings into decisions and action items using selectable note templates
 
 #### 📊 Specialized Tools
 - **[Dataspot](https://Dataspot.ai)** 🔄 - Data analysis summaries
