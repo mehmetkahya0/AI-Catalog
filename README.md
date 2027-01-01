@@ -575,6 +575,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard)** 🆓 - IDE extension and GitHub Action catching AI-hallucinated packages and unpinned MCP servers
 - **[Cublet](https://cublet.cc)** 🆓 - Open-source macOS disk cleaner with a standalone Rust MCP server for AI coding agents
 - **[NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp)** 🔄 - MCP server that measures a model response and shows the provenance of each signal
+- **[11book](https://11book.ai)** 💰 - One API key for Claude, GPT, Gemini and Grok with OpenAI and Anthropic formats, pay per use
 
 ## Low Code - no code Tools
 - Magicform
