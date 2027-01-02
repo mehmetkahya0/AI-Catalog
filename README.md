@@ -770,7 +770,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Poe](https://poe.com)** 🔄 - Multiple AI models in one platform
 - **[ChatTable](https://github.com/Garyxie-ing/chattable)** 🆕🆓 - Open-source multi-AI group chat: seat several AIs at one table
 - **[Adoree](https://adoree.ai)** 🔄 - AI relationship assistant that helps couples say what they mean and find next steps
-- **[Quock](https://apps.apple.com/app/quock/id6785608333)** 🆓 - Open-source iPhone app to chat with Ollama Cloud models using your ollama.com account
+- **[Quock](https://apps.apple.com/app/quock/id6785608333)** 🆓 - Private AI on iPhone, iPad and Mac: small models run on the device, Ollama Cloud for bigger ones
 - **[Okroh](https://okroh.com)** 🆕🆓 - Private AI chat for Mac and Windows; chats and memory stay encrypted on your computer
 - **[Unrestrictable](https://unrestrictable.ai)** 🔄 - AI chat across 300+ models, plus images and video; 10 free turns with no sign-up
 - **[TaoTalk AI](https://taoapex.com/en/products/talk/)** 🔄 - AI companion chat for iOS with long-term memory for roleplay and language practice
