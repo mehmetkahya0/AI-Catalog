@@ -810,7 +810,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - WatchNow AI
 - [Pixel Pet](https://letmethink.cc/app/pixel-pet/) - Turn a personality description into an ASCII pixel companion
 - **[OutfitRating](https://outfitrating.com)** 🔄 - Selfie color analysis that finds your color season out of 12, plus outfit ratings from 0 to 100
-  
+- **[StarMeet](https://star-meet.com)** 🔄 - Deterministic Western and Vedic birth charts (NASA JPL DE440) with Google Gemini Q&A.
+
 ## Gaming
 - CAPTURELAB
 - Pixelicious
