@@ -626,7 +626,8 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Riffusion](https://riffusion.com)** 🆓 - AI music generation from text
 - **[AIVA](https://aiva.ai)** 🔄 - AI music composition
 - **[MuseGen](https://musegen.org)** 🆕 - AI music creation platform and audio edit tools
-- **[BeatMusic](https://beatmusic.ai)** 🔄 - AI music generator that turns a text idea or lyrics into full songs with vocals
+- **[BeatMusic](https://beatmusic.ai)**
+- **[TabCraft AI](https://tabcraftai.com)** 🔄 - Browser-based AI guitar and bass tablature generator that transcribes audio tracks into editable 6-string tabs with GP5 and printable PDF export 🔄 - AI music generator that turns a text idea or lyrics into full songs with vocals
 
 #### 🔧 Audio Enhancement
 - **[AI Mashup Maker](https://aimashupmaker.com/)** 🔄 - Mix vocals and backing tracks in the browser, with optional AI stem separation
