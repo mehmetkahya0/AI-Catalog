@@ -718,6 +718,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[SeedanceCheap](https://seedancecheap.com/)** 💰 - Independent Seedance 2.5 video studio and API
 - **[TubeTube](https://www.tubetube.io)** 🆕🔄 - Lyrics or story to a multi-scene video with consistent characters
 - **[RefVid](https://refvid.com)** 🆕🔄 - Reference photos keep a face or product label consistent across clips
+- **[PromoTakes](https://promotakes.com/)** 🆕🔄 - Turns a single product photo or game screenshot into 3-act 1080p ad cuts with pixel-locked text overlays
 ## 3D
 - Meshy
 - [Luphra](https://www.luphra.com)
