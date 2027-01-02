@@ -1136,6 +1136,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[Warmr](https://warmr.pt-pro.ch/en/)** 🔄 - Swiss post scheduler with AI captions; plan Instagram, TikTok, LinkedIn, YouTube from Claude
 - **[Publora](https://publora.com)** 🔄 - Schedules posts to 10 networks from a calendar, a REST API or an MCP server for AI agents
 - **[Leadsets](https://www.leadsets.ai)** 🔄 - B2B contact data for AI agents via API and a remote MCP server, from $29/mo
+- **[Verpeak](https://verpeak.com)** 🔄 - AI search visibility, 42-bot crawler checker, and GEO optimization across 10 AI engines
 
 ## AI Productivity
 > AI tools to enhance personal and professional productivity
