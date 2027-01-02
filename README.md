@@ -619,6 +619,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - **[WaveOrbit](https://waveorbit.runlocaltools.com/)** 🔄 - On-device Whisper transcription of audio and video to TXT, SRT or VTT; no upload
 - **[DailyVox](https://getdailyvox.com/)** 🆓 - Voice journal for iPhone and Android that transcribes entries on the phone, no account
 - **[Vibe Typer](https://vibetyper.com)** 🔄 - Types what you say into any app on Mac, Windows, Linux, iPhone and Android
+- **[AI Voicer](https://aivoicer.org/)** 🔄 - Converts written text into AI speech and offers voice cloning and audio transcription
 
 #### 🎵 Music Generation
 - **[Suno AI](https://suno.ai)** 🆕 - AI music and song generation
