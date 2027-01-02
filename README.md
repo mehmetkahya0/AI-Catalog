@@ -749,6 +749,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - Alpha3D
 - **[objekto.io](https://objekto.io/en)** 🆕🔄 - Words, a photo or a sketch to a multi-part 3D-printable design, then printed and delivered
 - **[Modelfy 3D](https://modelfy.art/)** 🆕🔄 - Turns images or text into textured 3D meshes with GLB, OBJ, STL and USDZ exports
+- **[PlotKip](https://plotkip.com/)** 🆕🔄 - Browser-native 3D AI game maker and world builder with playable templates, HTML5 and GLB exports
 - **[TrueDraft CAD](https://www.truedraftcad.com)** 🔄 - Open-source AI floor plan sketch to 2D CAD, 3D model, DXF, SVG and printable STL
 - **[itwalks](https://abdumutalipabay0.github.io/itwalks/)** 🆓 - Agent skill that redesigns a 3D-printable robot dog and finds its walk in simulation
 
